@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>LabChirp Manual v1.60</title>
+<style>
+body {
+  font-family: Verdana, Geneva, Arial, sans-serif;
+  background: #8893C0;
+  padding: 0 0 4em 0;
+  counter-reset: h2counter;
+}
+.wrapper {
+  max-width: 60em;
+  margin: auto;
+  background: #FFE8D0;
+  padding: 2em;
+  border-radius: 1em;
+  box-sizing: border-box;
+}
+h1, h2, h3, h4 {
+  margin-top: 1.7em;
+  margin-bottom: 0.7em;
+  color:#3a60ab;
+}
+h1 { font-size: 2em;}
+h2 { font-size: 1.5em;}
+h3 { font-size: 1.333em}
+h4 { font-size: 1.15em; font-weight: normal; margin-top: 1em; margin-bottom: 0.2em;}
+
+h2.numbered { counter-reset: h3counter;}
+h2.numbered::before {
+  content: counter(h2counter) ".\a0\a0";
+  counter-increment: h2counter;
+}
+h3.numbered::before {
+  content: counter(h2counter) "." counter(h3counter) ".\a0\a0";
+  counter-increment: h3counter;
+}
+
+ol.toc { counter-reset: toclevel1; padding-left: 0.7em}
+ol.toc > li { display:block;}
+ol.toc > li::before { content: counter(toclevel1) "."; width:2em; display:inline-block; text-align:right; margin-right:0.67em; counter-increment: toclevel1 }
+ol.toc > li > ol { counter-reset: toclevel2; padding-left: 1.7em}
+ol.toc > li > ol > li { display: block}
+ol.toc > li > ol > li:before { content: counter(toclevel1) "." counter(toclevel2) "."; width:4em; display:inline-block; text-align:right; margin-right:0.67em; counter-increment: toclevel2 }
+
+li {
+  margin: 0.4em 0;
+}
+
+p, dl {
+  margin-top: 0.2em;
+  margin-bottom: 0.75em;
+}
+dt {
+  font-weight: bold;
+  display: inline;
+}
+dd::after {
+  content: "";
+  margin-bottom: 0.5em;
+  display: block;
+}
+dd {
+  margin-left: 0;
+  display: inline;
+}
+
+table {
+  border: none;
+  border-collapse: collapse;
+}
+td {
+  border: none;
+  text-align: left;
+  padding: 0.3em 0.4em 0.2em 0.2em;
+  min-width: 6em;
+  vertical-align: top;
+}
+.dotfill {
+  border-style: dotted;
+  border-width: 0 0 0.18em 0;
+  border-color: #888888;
+  display: -ms-grid;
+  display: grid;
+  padding-top:0.95em;
+}
+.dotfillcontent {
+  float:left;
+  margin-right: 0.3em;
+}
+.menuitem {
+  border: 0.1em solid #D8D8D8;
+  background: #F8F8F8;
+  color: #000000;
+  padding: 0 0.3em;
+  font-size: 0.9em;
+  font-family: "ms sans serif", Arial, sans-serif;
+  font-weight: normal;
+  white-space: nowrap;
+}
+.button {
+  border: 0.1em solid #ADADAD;
+  background: #E1E1E1;
+  color: #000000;
+  padding: 0.05em 0.4em 0 0.4em;
+  font-size: 0.9em;
+  font-family: "ms sans serif", Arial, sans-serif;
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+kbd {
+  background: #EEEEEE;
+  color: #000000;
+  box-shadow: 0.05em 0.2em 0.15em white inset;
+  white-space: nowrap;
+  display: inline-block;
+  text-align: center;
+  padding: 0.1em 0.25em 0.0em 0.15em;
+  margin: 0 0.1em;
+  font-size: 1em;
+  font-weight: bold;
+  font-style: italic;
+  min-width: 1em;
+  border-style: solid;
+  border-color: #BBBBBB;
+  border-width:  0.1em 0.1em 0.2em 0.1em;
+  border-radius: 0.3em;
+}
+
+@media screen and (max-width: 44em)
+{
+  .wrapper {
+    padding: 2em 1em;
+  }
+}
+
+@media print
+{
+  a {
+    color: #5500C0 !important;;
+  }
+  
+  body, .wrapper {
+    background: none;
+  }
+  .wrapper {
+    padding: 0 1em;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+
+<article>
+<header>
+<h1>LabChirp version 1.60</h1>
+By Labbed
+</header>
+<nav>
+<h2>Index</h2>
+<ol class="toc">
+<li><a href="#about">About</a>
+<ol>
+<li><a href="#about_license">License</a></li>
+</ol>
+</li>
+<li><a href="#changelog">Changelog</a></li>
+<li><a href="#usage">Usage</a>
+<ol>
+<li><a href="#usage_overview">Overview</a></li>
+<li><a href="#usage_fileoperations">File operations</a></li>
+<li><a href="#usage_settings">Settings</a></li>
+<li><a href="#usage_quality">Quality</a></li>
+<li><a href="#usage_waves">Waves</a></li>
+<li><a href="#usage_envelopes">Envelopes</a></li>
+<li><a href="#usage_copychannel">Copy channel</a></li>
+<li><a href="#usage_effects">Effects</a></li>
+<li><a href="#usage_mutator">Mutator</a></li>
+<li><a href="#usage_randomizer">Randomizer</a></li>
+<li><a href="#usage_batchsave">Batch save</a></li>
+<li><a href="#usage_keyboardshortcuts">Keyboard Shortcuts</a></li>
+</ol>
+</li>
+<li><a href="#contact">Contact</a></li>
+</ol>
+</nav>
+
+<h2 class="numbered" id="about">
+About
+</h2>
+<p>
+LabChirp is a powerful but simple-to-use free program for creating sound effects to use for anything you want, with a lot of precision and control.
+</p>
+<p>
+If you find any bugs or have a great suggestion on how to improve LabChirp, please let me know!
+</p>
+<p>
+Contact information can be found at the end of this manual.
+</p>
+
+<h3 class="numbered" id="about_license">License</h3>
+<p>
+LabChirp is free to download and free to use. Any sounds you create with LabChirp (including randomized ones) are yours, which means you may use them however you want, even for commercial projects.<br />
+Feel free to redistribute LabChirp in any way you want, but please include this manual unmodified along with the program and make sure you don't charge anything for LabChirp itself in any way.
+</p>
+<p>
+You do not have to pay anything to use LabChirp. However, if you find it useful, and if you feel generous, you can support me by donating using the instructions found on the <a href="http://labbed.net/about/">About page</a> on my website. It would be very appreciated! See <a href="#contact">Contact</a> below for more details.
+</p>
+
+<h2 class="numbered" id="changelog">
+Changelog
+</h2>
+<p>
+What happened since last version?
+</p>
+
+<h3>v1.60</h3>
+<ul>
+<li><b>Improved mutator!</b><br />
+Batch save has been added to Mutator, and the option to randomly change waveform.</li>
+<li><b>Higher precision!</b><br />
+A second decimal place has been added to frequency and volume/amplitude of all waves.</li>
+<li><b>Higher frequencies!</b><br />
+All waves' frequencies can now go up to 9999.99 Hz.</li>
+<li><b>Better Mac compatibility!</b><br />
+Mac users should now be able to hear the sound when pressing play.</li>
+<li><b>Better visuals for envelopes!</b><br />
+Envelopes are now filled (with configurable opacity).</li>
+<li><b>Bug fixes!</b><br />
+<ul>
+<li>Changing sample rate while sound is playing caused the playback indicator to appear at an incorrect position.</li>
+<li>Trying to save a Randomizer preset caused another preset to load for some people, making it impossible to save.</li>
+</ul>
+</ul>
+
+<h3>v1.50</h3>
+<ul>
+<li><b>Effects!</b><br />
+Apply cool sound filters/effects such as Reverb and Flanger to your sound!</li>
+<li><b>Trim silence!</b><br />
+Automatically trim silence at the beginning and/or end of your sound.</li>
+<li><b>Various bug-fixes and smaller layout/convenience adjustments:</b><br />
+<ul>
+<li>Clickable stop button.</li>
+<li>Playback indicator.</li>
+<li>Envelope preview in the Randomizer.</li>
+<li>Splash screen.</li>
+<li>Wave frequency accuracy correction (was 0.05 % off before).</li>
+<li>Loud sounds could overflow and "loop" instead of being clipped.</li>
+<li>Small Mono compatibility fixes.</li>
+<li>Probably some other bug fixes that I forgot about.</li>
+</ul>
+</ul>
+
+<h3>v1.25</h3>
+<ul>
+<li><b>More quality options!</b><br />
+You can now apply dither and oversampling.</li>
+<li><b>A more intuitive way of editing envelopes!</b><br />
+Simply click anywhere to add a point, and move a point by dragging it.</li>
+<li><b>Curves for the envelopes!</b><br />
+To create some really smooth envelopes without having to add many points.</li>
+<li><b>Mutator!</b><br />
+To randomly tweak a sound.</li>
+<li><b>Back/forward buttons for the randomizer!</b><br />
+If you accidentally skipped a cool random sound you can restore it.</li>
+<li><b>Batch save random sounds!</b><br />
+Select a preset in the randomizer and save a whole bunch of sounds at once!</li>
+<li><b>Faster sound generation!</b><br />
+Taking advantage of multiple cores.</li>
+<li><b>Copy/paste for envelopes!</b><br />
+Copy one envelope and paste it into another!</li>
+<li><b>Added shortcuts to switch channels.</b><br />
+<kbd>Ctrl</kbd> + <kbd>Tab</kbd>/<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> or <kbd>Ctrl</kbd> + <kbd>1</kbd>-<kbd>8</kbd>.</li>
+<li><b>More customization.</b><br />
+You can choose your own colors for the envelopes, among other things!</li>
+<li><b>Save/export split!</b><br />
+Before, both a WAV and LCH file was created when you saved. Now you can choose to save only one of these, if you want.</li>
+<li><b>General UI fixes.</b><br />
+Such as grayed out buttons for muted channels, double buffered panels and DPI compatibility.</li>
+</ul>
+
+<h3>v1.00</h3>
+<ul>
+<li><b>Higher quality sound!</b><br />
+You can now choose between 22050/44100 Hz and 8-bit/16-bit.</li>
+<li><b>More envelopes!</b><br />
+Modulation waves also have envelopes now.</li>
+<li><b>New waveform!</b><br />
+Noise2! Which is like Noise with a linear interpolation. Also, modulations have the Custom Wave too now.</li>
+<li><b>Randomizer!</b><br />
+To generate random sounds!</li>
+<li><b>General interface redesigns.</b><br />
+Some things has been moved to a more logical position and some other stuff has been added or removed.</li>
+<li><b>More wave accuracy.</b><br />
+There were some problems with offset and Noise but it should be fixed now. Also, most values now have one decimal.</li>
+<li><b>Easier value edit!</b><br />
+You can now click on the number next to a slider to edit its value.</li>
+<li><b>Undo!</b><br />
+You can now undo and redo.</li>
+<li><b>Other not very interesting stuff.</b><br />
+Like settings, bugfixes, an about box, menubar and more!</li>
+</ul>
+
+<h3>v0.85</h3>
+<ul><li><b>Initial release.</b></li></ul>
+
+<h2 class="numbered" id="usage">
+Usage
+</h2>
+<p>
+Here follows a complete explanation for every control in LabChirp.
+</p>
+
+<h3 class="numbered" id="usage_overview">Overview</h3>
+<p>
+Sounds in LabChirp are generated based on the parameters found inside the <b>Wave</b> tab. Up to eight <b>channels</b> can be edited individually. Additionally, effects can be applied to the sound from the <b>Effects</b> tab.
+</p>
+<h4>Channels</h4>
+<p>
+To the right you will see eight buttons corresponding to the different channels. Each channel generates an output based on its individual parameter settings defined in the Wave tab. When the sound is generated, the output of each enabled channel is combined.
+</p>
+<p>
+To edit the parameters of another channel, switch to it by clicking on the button with the channel's number. Make sure the channel is enabled if you want it included in the sound.
+</p>
+<p>
+To enable (unmute) a channel, check the box next to that channel's button.
+</p>
+<p>
+You can copy elements from one channel to another using the controls below the column of channel buttons. See <a href="#usage_copychannel">Copy channel</a> for more information.
+</p>
+<h4>Wave tab</h4>
+<p>The Wave tab is where you edit a channel's parameters that define its output.</p>
+<p>
+At the top, you will see settings for <b>Length</b> and <b>Delay</b>.
+</p>
+<dl>
+<dt>Length:</dt>
+<dd>The length of the channel's output. One length value is equal to 1/22050 seconds (one sample for 22050 Hz and two samples for 44100 Hz). You can also input the length in seconds by clicking on the value shown to its right.</dd>
+<dt>Delay:</dt>
+<dd>How much silence is added before the channel's output starts. Same unit as Length.</dd>
+</dl>
+<p>
+Below the Length and Delay settings are three different groups of controls, labeled <span style="text-decoration: underline">Main&nbsp;wave</span>, <span style="text-decoration: underline">Frequency&nbsp;modulation</span> and <span style="text-decoration: underline">Volume&nbsp;modulation</span>. These are the basic waves that make up the channel's output.
+See <a href="#usage_waves">Waves</a> below for details.
+</p>
+<p>
+Below these controls, you will see the Envelope/Custom wave edit box. This is where you define the nine different envelopes/custom waveforms for the different waves. To switch envelope, click on the button to the left of the slider corresponding to the value whose envelope you wish to define. To define a custom waveform, click the button below the corresponding waveform selector on the right side.
+See <a href="#usage_envelopes">Envelopes</a> below for more details.
+</p>
+<h4>Effects tab</h4>
+<p>The Effects tab is where you add and edit effects that will be applied to your sound, or a channel's output individually.</p>
+<p>
+There is a button to add different effects, and a checkbox to determine whether the effects should be applied to all channels at once, or to individual channels. See <a href="#usage_effects">Effects</a> below for more details.
+</p>
+<h4>Playback</h4>
+<p>The large button to the lower right is used to play your current sound. The WAV graph on the bottom displays a visual representation of your generated sound.</p>
+
+<h4>Mutator and Randomizer</h4>
+<p>
+The Mutator button to the lower right brings up the <b>Mutator</b>, which is used to apply slight transformations to the parameters of your sound. See <a href="#usage_mutator">Mutator</a> below for more details.
+</p>
+<p>
+The Randomizer button to the lower right brings up the <b>Randomizer</b>, where you can generate a new completely randomized sound. See <a href="#usage_randomizer">Randomizer</a> below for details.
+</p>
+
+<h3 class="numbered" id="usage_fileoperations">
+File operations
+</h3>
+<p>All file operations can be found under <span class="menuitem">File</span> in the menu bar, and can also be accessed with keyboard shortcuts.</p>
+<h4>New</h4>
+<p>
+If you want to start over, click <span class="menuitem">File &#9656; New</span> (or press <kbd>Ctrl</kbd> + <kbd>N</kbd>). This will reset all parameters and start a new project.
+</p>
+<h4>Open</h4>
+<p>
+To load a previously saved sound, click <span class="menuitem">File &#9656; Open...</span> (<kbd>Ctrl</kbd> + <kbd>O</kbd>), locate the file and click <span class="button">Open</span>.
+</p>
+<h4>Save</h4>
+<p>
+You can <span class="menuitem">Save</span> a project file (.lch) so you can edit it later, or you can use <span class="menuitem">Export WAV...</span> to create a wave file (.wav) so you can use it elsewhere, or you can do both at the same time with the <span class="menuitem">Save and Export...</span> option.<br />
+The output quality of the wave file depends on the quality settings found under the <span class="menuitem">Quality</span> menu. See <a href="#usage_quality">Quality</a> below for more details.
+</p>
+<h3 class="numbered" id="usage_settings">Settings</h3>
+<p>
+To edit settings, click <span class="menuitem">Edit &#9656; Settings...</span>. This will open the settings window which contains two tabs:
+</p>
+<h4>General</h4>
+<dl>
+<dt>Default output quality</dt>
+<dd>determines the default quality setting of new projects.</dd>
+<dt>Default Dither <span style="font-weight:normal">and</span> Default Oversampling</dt>
+<dd>determine the default dither/oversampling setting of new projects.</dd>
+<dt>Trim leading silence <span style="font-weight:normal">and</span> Trim trailing silence</dt>
+<dd>determine the default settings for silence trimming.</dd>
+<dt>Show splash screen</dt>
+<dd>determines whether or not to display the splash screen when the program starts.</dd>
+<dt>Envelope editing</dt>
+<dd>lets you choose your preferred envelope editing behaviour.</dd>
+<dt>Max undo</dt>
+<dd>lets you limit the amount of available undo steps per channel.</dd>
+<dt>Ctrl+S =</dt>
+<dd>determines what happens when you press <kbd>Ctrl</kbd> + <kbd>S</kbd>.</dd>
+</dl>
+
+<h4>Appearance</h4>
+<dl>
+<dt>Line smoothing</dt>
+<dd>determines whether or not the envelope lines are drawn anti-aliased.</dd>
+<dt>Point shape</dt>
+<dd>determines the appearance of the envelope points.</dd>
+<dt>Fill opacity</dt>
+<dd>determines the opacity of the fill of the envelope.</dd>
+<dt>Color settings:</dt>
+<dd>The color boxes let you edit the colors of the different elements of the envelopes and the WAV graph. There is a sample envelope at the bottom. Use the selector to switch between envelopes to see how they will look.
+</dd>
+</dl>
+<p>
+Click <span class="button">OK</span> to save your settings ("settings.cfg" will be created in the same directory as "LabChirp.exe").
+</p>
+
+<h3 class="numbered" id="usage_quality">Quality</h3>
+<h4>22050 Hz/44100 Hz</h4>
+<p>
+Hertz (Hz) determines the sample rate (values per second) of the output sound. Higher sample rate allows for higher frequencies and better sound fidelity.
+</p>
+
+<h4>8-bit/16-bit</h4>
+<p>
+Bit depth determines the resolution of the samples. An 8&#8209;bit sound has a resolution of 256 values per sample, while a 16&#8209;bit sound has 65536 values per sample. Higher resolution allows for finer detail. You can clearly hear a difference for instance at the end of long fade outs.
+</p>
+
+<h4>Trim silence</h4>
+<dl>
+<dt>Leading:</dt>
+<dd>This option will remove all silence at the beginning of your sound.</dd>
+<dt>Trailing:</dt>
+<dd>This option will remove all silence at the end of your sound.</dd>
+</dl>
+
+<h4>Dither</h4>
+<p>
+With a limited resolution, the program needs to round a generated value to fit the resolution. Imagine a really quiet sine wave with values ranging from -0.4 to +0.4. If the rounding is consistent, all its values will be rounded to 0.<br />
+Dither is basically inconsistent rounding, to get a more accurate average representation, so you can still hear the wave even after you really shouldn't be able to with the current resolution. Although it can be a bit noisy.
+</p>
+<p>There are two different methods of dither in LabChirp:
+</p>
+<dl>
+<dt>Floyd-Steinberg</dt>
+<dd>simply forwards the rounding error to the next sample and adds it to its value, which gives a very even and reliable estimation of the sound. May however in some cases result in audible artifacts.</dd>
+<dt>Noise</dt>
+<dd>adds a really subtle noise to the sound, making the rounding more chaotic. Results in no audible artifacts.</dd>
+</dl>
+<p>
+Keep in mind that dither is not guaranteed to improve the quality of the sound, and may add unwanted noise. Experiment and use your own judgement!
+</p>
+
+<h4>Oversampling</h4>
+<p>
+Oversampling can greatly improve the quality of the sound. It is especially noticeable with sounds featuring sharper waveforms, like saw and square, at high frequencies.<br />
+With oversampling, each sample will become an average of adjacent values between the previous sample and the next. This gives a much better representation of the actual value.<br />
+A higher setting means better quality, as more adjacent values are gathered per sample, but the sound will take longer to generate.
+</p>
+
+<p>
+Note that dither and oversampling does not affect the output sound's file size.
+</p>
+
+<h3 class="numbered" id="usage_waves">Waves</h3>
+
+<p>Sound in LabChirp is generated through wave calculations. Three waves each play a different role in creating the sound:</p>
+<dl>
+<dt>Main wave:</dt>
+<dd>The basic wave of your sound.</dd>
+<dt>Frequency modulation:</dt>
+<dd>Modulates ("vibrates") the pitch of the main wave.</dd>
+<dt>Volume modulation:</dt>
+<dd>Modulates the volume of the main wave.</dd>
+</dl>
+<h4>Wave parameters</h4>
+<p>
+Each wave has its own <b>frequency</b>, <b>volume/amplitude</b>, <b>waveform</b> and <b>waveform offset</b>:
+</p>
+<dl>
+<dt>Frequency</dt>
+<dd>determines how fast the wave will repeat (in Hz).</dd>
+<dt>Volume/amplitude</dt>
+<dd>determines the strength of the wave.</dd>
+<dt>Waveform</dt>
+<dd>is the shape of the wave. There are eight different waveforms to choose from, including a user defined Custom wave. These are selected from the waveform selector to the right. Try them out to hear the difference!<br />
+To edit the Custom waveform, click the <span class="button">Custom</span> button below the waveform selector. See <a href="#usage_envelopes">Envelopes</a> below for details on how to edit envelopes and custom waveforms.</dd>
+<dt>Offset</dt>
+<dd>is adjusted using the slider below the waveform selector. This determines the offset/phase of the waveform. This can be useful for a bit more advanced sounds.<br />
+When <span class="menuitem">Noise</span> or <span class="menuitem">Noise2</span> is selected, offset instead determines the random seed for the noise generation.</dd>
+</dl>
+
+<p>Note that the frequency slider stops at 3000 Hz for the Main wave, and at 1000 Hz for modulation waves, but all can reach up to 9999.99 Hz by manually entering a value into the text box to the right of the slider, or by using the buttons around the slider.</p>
+
+<h3 class="numbered" id="usage_envelopes">Envelopes</h3>
+<p>
+With envelopes, you can freely control a parameter of the sound over time. A simple example would be to make the frequency gradually increase, or the volume lower and lower (like a fade-out), but you can give the envelope any shape you want.<br />
+The envelope editor is also used to create custom waveforms, where the graph instead represents the shape of the wave.
+</p>
+<p>
+Main wave, Frequency modulation and Volume modulation have two envelopes and one Custom wave each.
+</p>
+<dl>
+<dt>Volume/Amplitude:</dt>
+<dd>This changes the volume or amplitude of the wave over time.</dd>
+<dt>Frequency:</dt>
+<dd>This changes the frequency of the wave over time.</dd>
+<dt>Custom wave:</dt>
+<dd>This lets you create your very own waveform! Be sure to have the <span class="menuitem">Custom</span> waveform selected in the waveform selector.</dd>
+</dl>
+<p>
+Select the envelope you want to edit by clicking the button to the left of the slider for that parameter. To edit custom wave, click the button located below the waveform selector.<br />
+After having selected the envelope, use the envelope panel to edit the points of the envelope.<br />
+The text above the envelope panel will indicate which envelope is currently selected.
+</p>
+<h4>Editing the envelopes</h4>
+<p>
+The following two methods can be used to edit the points of the envelope. Choose the one you prefer in the <span class="menuitem">Settings</span>.
+</p>
+<p><b>Mode A:</b></p>
+<ul>
+<li>Move a selected point to the cursor with left-click.</li>
+</ul>
+
+<p><b>Mode B (default):</b></p>
+<ul>
+<li>Create a point by left-clicking on an empty space.</li>
+<li>Select a point with left-click.</li>
+<li>Move a point by dragging it with the left mouse button.</li>
+<li>To remove a point, drag it outside the envelope panel.</li>
+</ul>
+<p>
+The following applies to both editing modes:
+</p>
+<ul>
+<li>To select a point, right-click on or near it. You can also use <kbd>Shift</kbd> + <kbd>Left</kbd> or <kbd>Shift</kbd> + <kbd>Right</kbd> to select the previous or next point respectively.</li>
+<li>You can move the selected point a single step using the <kbd>Arrow keys</kbd> for more precision. Holding <kbd>Ctrl</kbd> will move it five steps.</li>
+<li>To add a point to the envelope, click <span class="button">+</span> to the right (or <kbd>Numpad+</kbd>/<kbd>Insert</kbd>) and a point will be added between the currently selected point and the next one. Note that no point can be created with the last point selected.</li>
+<li>To remove a point from the envelope, click <span class="button">-</span> to the right (or <kbd>Numpad-</kbd>/<kbd>Delete</kbd>) and the currently selected point will be removed. Note that the first and last point of the envelope cannot be removed.</li>
+</ul>
+<p>
+The coordinates of the selected point are displayed to the right above the envelope panel.
+</p>
+<p>
+To the right of the envelope there is an <span class="button">Edit</span> button, which opens a menu with more commands:
+</p>
+<dl>
+<dt><span class="menuitem">Flip Horizontally</span>:</dt>
+<dd>Flips the points of envelope horizontally.</dd>
+<dt><span class="menuitem">Flip Vertically</span>:</dt>
+<dd>Flips the points of the envelope vertically.</dd>
+<dt><span class="menuitem">Copy</span>:</dt>
+<dd>Copies the current envelope to clipboard.</dd>
+<dt><span class="menuitem">Paste</span>:</dt>
+<dd>Pastes a copied envelope into the current one. Note that different kinds of envelopes can be copied between each other. You can for instance copy the Main Frequency envelope and paste it into the Main Volume envelope.</dd>
+<dt><span class="menuitem">Reset</span>:</dt>
+<dd>Resets the envelope to its default state.</dd>
+</dl>
+<p>
+Check the <b>Curves</b> checkbox to interpolate between points with a Bézier curve instead of straight lines.
+</p>
+
+
+<h3 class="numbered" id="usage_copychannel">Copy channel</h3>
+<p>
+To copy elements of a channel to another channel, follow these steps:
+</p>
+<ol>
+<li>
+Select the channel from which you would like to copy by clicking its button.<br />
+The text below the channel buttons should say "Copy Channel X to:" where X is the currently selected channel.
+</li>
+<li>
+Select the destination channel from the drop down list.
+</li>
+<li>
+Click <span class="button">Go!</span>.<br />
+The copy window will appear, containing options for which elements to copy.
+</li>
+<li>
+De-select anything you do not want to copy from that channel and then click <span class="button">Copy</span>.
+</li>
+</ol>
+
+
+<h3 class="numbered" id="usage_effects">Effects</h3>
+<p>
+To make your sound more exciting, you can try adding effects.<br />
+Switch to the <b>Effects tab</b> and select an effect to add from the menu opened by clicking the <span class="button">Add effect...</span> button.<br />
+The effect you chose will show up as a panel with relevant controls in the effect list below. You can add more effects if you want. Effects are applied in the order they appear from top to bottom.
+</p>
+<p>
+On an effect panel's title bar (gray area at the top) you will find its name, and some controls:
+</p>
+<dl>
+<dt>Collapse/expand (<span class="button" style="background:#B0B0B0">&#0709;</span>/<span class="button" style="background:#B0B0B0">&#0707;</span>):</dt>
+<dd>Use this to collapse or expand the contents of the effect panel, so it takes up less visual space.</dd>
+<dt>Enable/disable (<span style="font-weight:normal">&#9745;</span>):</dt>
+<dd>Enable/disable effect. If this is unchecked, the effect will be ignored/not applied.</dd>
+<dt>Move up/down (<span class="button" style="background:#B0B0B0">&#8593;</span>/<span class="button" style="background:#B0B0B0">&#8595;</span>):</dt>
+<dd>Move the effect up or down in the list. You can also use the title bar to drag and drop the effect to the desired position.</dd>
+<dt>Remove (<span class="button" style="background:#F08080">X</span>):</dt>
+<dd>Remove the effect from the list.</dd>
+</dl>
+
+<p>
+Inside an effect panel, on its right side, there are eight checkboxes numbered 1 through 8. If "Apply to all channels" is unchecked, these checkboxes determine which channels the effect will be applied to.
+</p>
+<p>
+All effect types are different, and thus each have their own set of parameters:
+</p>
+<h4>Echo</h4>
+<p>Adds a set number of repetitions over the sound, with a given delay and decay value.</p>
+<dl>
+<dt>Delay:</dt>
+<dd>The delay between each repetition in milliseconds.</dd>
+<dt>Decay value:</dt>
+<dd>The relative volume for each repetition.</dd>
+<dt>Iterations:</dt>
+<dd>The number of repetitions to add over the sound.</dd>
+</dl>
+
+<h4>Reverb</h4>
+<p>This effect makes the essence of the sound linger for a while, simulating the acoustics of a large room.</p>
+<dl>
+<dt>Room size:</dt>
+<dd>An arbitrary size of the "room" the sound echoes through. Larger values means longer decay times.</dd>
+<dt>Wet/dry:</dt>
+<dd>How much of the original sound is heard. A value of 0 means that only the reflections will be heard, while 100 means only the original sound is heard.</dd>
+</dl>
+
+<h4>Overdrive</h4>
+<p>Boosts the volume of the sound, but limits any parts exceeding the original maximum volume, resulting in a louder and grittier sound without actually increasing the volume.</p>
+<dl>
+<dt>Amount:</dt>
+<dd>How much to amplify the original sound before limiting.</dd>
+<dt>Soft:</dt>
+<dd>Determines whether or not the sound will be hard clipped, or receive a softer treatment where the wave values are gradually limited approaching the clipping edge.</dd>
+</dl>
+
+<h4>Flanger</h4>
+<p>Adds a slightly slower or faster copy over the sound, which results in a sweeping effect.</p>
+<dl>
+<dt>Speed:</dt>
+<dd>How much the speed of the copy is increased or decreased. Values further from 0 results in a faster sweep.</dd>
+<dt>Offset:</dt>
+<dd>The original offset of the copy.</dd>
+<dt>Inverted:</dt>
+<dd>With this checked the copy will be inverted, or "upside down", resulting in a different and often more distinct sweeping sound.</dd>
+</dl>
+
+<h4>Chord</h4>
+<p>Combines several pitch-shifted versions of the sound. Note that the pitch is different, but the length remains the same.<br />
+You can have four voices with different pitches and volumes at once.</p>
+<dl>
+<dt>Relative note (leftmost control):</dt>
+<dd>How many semitones this voice will be pitched up or down.</dd>
+<dt>Volume:</dt>
+<dd>The volume for this voice. Set to 0 to disable.</dd>
+</dl>
+
+<h4>Bitcrusher</h4>
+<p>This effect will reduce the apparent resolution of your sound, to achieve a more lo-fi or "retro" sound.</p>
+<p>Note that Bitcrusher does not affect the actual bitrate of the sound file.</p>
+<dl>
+<dt>Depth:</dt>
+<dd>Determines the amount of available values per sample the resulting sound will have, in bits. 8&nbsp;bits means 256 values, 4&nbsp;bits means 16 values and so on. You can even enter a non-integer value, such as 2.6&nbsp;bits, to get 6 values.</dd>
+<dt>Sample rate:</dt>
+<dd>Determines how many samples per second the resulting sound will have.</dd>
+<dt>Dither:</dt>
+<dd>Adds noise to the input sound to eliminate consistent rounding. See a more detailed explanation of dither under <a href="#usage_quality">Quality</a> above.</dd>
+<dt>Center:</dt>
+<dd>With an <b>even</b> number of available values, there will be an equal amount of positive and negative values, but none at 0. With this option unchecked, the values will instead be shifted so that one of them will be at 0. <br />
+With an <b>uneven</b> number of available values, there will always be one at 0, so in that case this option does nothing.</dd>
+</dl>
+
+<h3 class="numbered" id="usage_mutator">Mutator</h3>
+<p>
+If you want to slightly change something with your sound but you are not sure exactly what, you can use the Mutator.<br />
+Click the <span class="button">Mutator</span> button below the channel buttons to open the Mutator. Adjust the sliders to determine how extreme the mutation of each element will be.<br />
+When you click <span class="button">Mutate!</span>, the parameters of your sound will change randomly.<br />
+You can apply the mutation to all enabled channels or only the selected channel.
+</p>
+
+
+<h3 class="numbered" id="usage_randomizer">Randomizer</h3>
+<p>
+If you are lazy, in a hurry, or find everything in this manual confusing, you can use the Randomizer to let LabChirp generate a sound for you!<br />
+Click the <span class="button">Randomizer</span> button below the channel buttons to open the Randomizer.<br />
+To quickly generate a random sound, simply select one of the presets and click <span class="button">Randomize!</span>.<br />
+This will overwrite any current sound you might be working on, so remember to save before randomizing!
+</p>
+<p>
+With the arrow buttons (<span class="button">&lt;</span> and <span class="button">&gt;</span>) next to the <span class="button">Randomize!</span> button, you can re-generate a previously generated sound. Useful if you heard a cool sound but accidentally generated a new one.
+</p>
+<p>
+You can also create and save your own presets!<br />
+The <b>&lt;New&gt;</b> preset has all parameters set to create the default sound, and is a good starting point for creating a new preset from scratch, but any preset can be edited.<br />
+The different tabs contain settings for the random generation. These settings can be saved by typing a name in the preset selector and clicking <span class="button">Save</span>.
+</p>
+
+<h4>Main</h4>
+<p>
+In this tab you can set the range for most of the controls in the Wave tab, and the number of channels to be randomized. For instance, if you set Main Frequency to Minimum 100 and Maximum 200, the main frequency value of the generated sound will be somewhere between 100 and 200.
+</p>
+<h4>Waveforms</h4>
+<p>
+Select all waveforms to be included in the randomization for each wave. For instance, if you only want Noise, have only that selected.<br />
+"Custom" will generate a random Custom wave.
+</p>
+<h4>Envelopes</h4>
+<p>
+In this tab, you can adjust how the different envelopes will be generated.
+</p>
+<dl>
+<dt>Start:</dt>
+<dd>Determines the position of the first point. For instance, if you want it to start at the top always, set both Minimum and Maximum to 100. To have it start somewhere between 20 and 50, set Minimum to 20 and Maximum to 50.</dd>
+<dt>Next X:</dt>
+<dd>Determines how far a new point will be placed from the previous in the horizontal (temporal) axis. "1" means it will be created only one step from the previous, and "500" means it will be created all the way at the end.</dd>
+<dt>Next Y:</dt>
+<dd>Determines how far up or down a new point will be placed relative to the previous. For instance, to make the envelope tend downwards, set the Minimum and Maximum value to something negative.</dd>
+</dl>
+<p>
+Hovering any of the colored areas to the left will display randomized previews for that envelope generated with the current parameters.
+</p>
+
+<h4>Effects</h4>
+<p>
+Effects can be added to a preset using the <span class="button">Add effect...</span> button. Adjust the number next to the effect's name to determine the probability in percent that the effect will be added to the sound.<br />
+All effects have their own minimum and maximum values for their specific parameters. For on/off parameters, a numeric value is used to determine the probability of the parameter's checkbox being checked.
+</p>
+
+
+<h3 class="numbered" id="usage_batchsave">Batch save</h3>
+<p>
+Click the <span class="button">Batch save...</span> button in the Randomizer or Mutator window to open the Batch save dialog. This allows you to generate several randomized/mutated sounds at once, based on the current Randomizer or Mutator settings.
+</p>
+<p>
+Select the number of sounds to generate, and their file type (LCH and/or WAV), then click <span class="button">Save...</span>. In the save dialog that appears, browse to the desired save location and input a base file name, and save. The generated files will use this name as a prefix, followed by a number.
+</p>
+
+
+<h3 class="numbered" id="usage_keyboardshortcuts">Keyboard shortcuts</h3>
+<p>Here is a list of all the keyboard shortcuts you can use in LabChirp.</p>
+
+<table>
+<tr><td style="min-width: 12em;"><div class="dotfillcontent"><kbd>P</kbd></div><div class="dotfill"></div></td><td>Play the sound</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Esc</kbd></div><div class="dotfill"></div></td><td>Stop currently playing sound</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>N</kbd></div><div class="dotfill"></div></td><td>Reset/New</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>O</kbd></div><div class="dotfill"></div></td><td>Load</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>S</kbd></div><div class="dotfill"></div></td><td>Save</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Z</kbd></div><div class="dotfill"></div></td><td>Undo</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Y</kbd></div><div class="dotfill"></div></td><td>Redo</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd></div><div class="dotfill"></div></td><td>Redo</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Alt</kbd> + <kbd>F4</kbd></div><div class="dotfill"></div></td><td>Exit LabChirp</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Tab</kbd></div><div class="dotfill"></div></td><td>Select next channel</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd></div><div class="dotfill"></div></td><td>Select previous channel</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>1</kbd>-<kbd>8</kbd></div><div class="dotfill"></div></td><td>Select specific channel</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>W</kbd></div><div class="dotfill"></div></td><td>Switch to the Wave tab</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>E</kbd></div><div class="dotfill"></div></td><td>Switch to the Effects tab</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>E</kbd></div><div class="dotfill"></div></td><td>Set focus to the Envelope panel</td></tr>
+</table>
+
+<br />
+<b>Envelope</b>
+<table>
+<tr><td style="min-width: 12em;"><div class="dotfillcontent"><kbd>Up</kbd></div><div class="dotfill"></div></td><td>Move selected point up one step</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Down</kbd></div><div class="dotfill"></div></td><td>Move selected point down one step</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Left</kbd></div><div class="dotfill"></div></td><td>Move selected point left one step</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Right</kbd></div><div class="dotfill"></div></td><td>Move selected point right one step</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Up</kbd></div><div class="dotfill"></div></td><td>Move selected point up five steps</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Down</kbd></div><div class="dotfill"></div></td><td>Move selected point down five steps</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Left</kbd></div><div class="dotfill"></div></td><td>Move selected point left five steps</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Ctrl</kbd> + <kbd>Right</kbd></div><div class="dotfill"></div></td><td>Move selected point right five steps</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Shift</kbd> + <kbd>Left</kbd></div><div class="dotfill"></div></td><td>Select previous point</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Shift</kbd> + <kbd>Right</kbd></div><div class="dotfill"></div></td><td>Select next point</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Numpad+</kbd></div><div class="dotfill"></div></td><td>Add point</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Insert</kbd></div><div class="dotfill"></div></td><td>Add point</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Numpad-</kbd></div><div class="dotfill"></div></td><td>Remove point</td></tr>
+<tr><td><div class="dotfillcontent"><kbd>Delete</kbd></div><div class="dotfill"></div></td><td>Remove point</td></tr>
+</table>
+
+<h2 class="numbered" id="contact">
+Contact
+</h2>
+<p style="margin-bottom:2em;">
+You can contact me by sending an email to <a href="&#109;&#097;&#105;&#108;&#116;&#111;:&#108;&#097;&#098;&#098;&#101;&#100;&#064;&#108;&#097;&#098;&#098;&#101;&#100;&#046;&#110;&#101;&#116;">&#108;&#097;&#098;&#098;&#101;&#100;&#064;&#108;&#097;&#098;&#098;&#101;&#100;&#046;&#110;&#101;&#116;</a>.<br />
+Please also visit my website for other stuff, at <a href="http://labbed.net/">Labbed.net</a>!
+</p>
+<p style="margin-bottom:2em;">
+<em>Have fun!</em>
+</p>
+</article>
+
+</div>
+</body>
