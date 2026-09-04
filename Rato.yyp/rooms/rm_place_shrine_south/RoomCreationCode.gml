@@ -1,1 +1,0 @@
-ds_list_add(global.completed_levels,room)
