@@ -1,7 +1,10 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"obj_enemy","order":2,"path":"objects/obj_enemy/obj_enemy.yy",},
     {"name":"obj_rato","order":1,"path":"objects/obj_rato/obj_rato.yy",},
+    {"name":"obj_rope","order":4,"path":"objects/obj_rope/obj_rope.yy",},
+    {"name":"obj_weapon_pointer","order":3,"path":"objects/obj_weapon_pointer/obj_weapon_pointer.yy",},
     {"name":"rm_combattest","order":3,"path":"rooms/rm_combattest/rm_combattest.yy",},
     {"name":"snd_click","order":17,"path":"sounds/snd_click/snd_click.yy",},
     {"name":"snd_correct","order":16,"path":"sounds/snd_correct/snd_correct.yy",},
@@ -30,6 +33,7 @@
     {"name":"spr_doortemp","order":4,"path":"sprites/spr_doortemp/spr_doortemp.yy",},
     {"name":"spr_enem_big","order":1,"path":"sprites/spr_enem_big/spr_enem_big.yy",},
     {"name":"spr_gold","order":2,"path":"sprites/spr_gold/spr_gold.yy",},
+    {"name":"spr_holder","order":15,"path":"sprites/spr_holder/spr_holder.yy",},
     {"name":"spr_interactible","order":3,"path":"sprites/spr_interactible/spr_interactible.yy",},
     {"name":"spr_key","order":4,"path":"sprites/spr_key/spr_key.yy",},
     {"name":"spr_knife_whandle","order":3,"path":"sprites/spr_knife_whandle/spr_knife_whandle.yy",},
@@ -70,6 +74,7 @@
     {"name":"spr_rato_shield","order":3,"path":"sprites/spr_rato_shield/spr_rato_shield.yy",},
     {"name":"spr_rato_sleeping","order":2,"path":"sprites/spr_rato_sleeping/spr_rato_sleeping.yy",},
     {"name":"spr_rato","order":1,"path":"sprites/spr_rato/spr_rato.yy",},
+    {"name":"spr_rope","order":16,"path":"sprites/spr_rope/spr_rope.yy",},
     {"name":"spr_saw","order":1,"path":"sprites/spr_saw/spr_saw.yy",},
     {"name":"spr_shieldbubble","order":8,"path":"sprites/spr_shieldbubble/spr_shieldbubble.yy",},
     {"name":"spr_slime1","order":1,"path":"sprites/spr_slime1/spr_slime1.yy",},
