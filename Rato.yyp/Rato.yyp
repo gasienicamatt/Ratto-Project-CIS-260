@@ -52,6 +52,8 @@
     {"id":{"name":"obj_enemy","path":"objects/obj_enemy/obj_enemy.yy",},},
     {"id":{"name":"obj_rato","path":"objects/obj_rato/obj_rato.yy",},},
     {"id":{"name":"obj_rope","path":"objects/obj_rope/obj_rope.yy",},},
+    {"id":{"name":"obj_wall","path":"objects/obj_wall/obj_wall.yy",},},
+    {"id":{"name":"obj_weapon_dir","path":"objects/obj_weapon_dir/obj_weapon_dir.yy",},},
     {"id":{"name":"obj_weapon_pointer","path":"objects/obj_weapon_pointer/obj_weapon_pointer.yy",},},
     {"id":{"name":"rm_combattest","path":"rooms/rm_combattest/rm_combattest.yy",},},
     {"id":{"name":"rm0","path":"rooms/rm0/rm0.yy",},},

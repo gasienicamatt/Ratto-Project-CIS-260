@@ -4,6 +4,8 @@
     {"name":"obj_enemy","order":2,"path":"objects/obj_enemy/obj_enemy.yy",},
     {"name":"obj_rato","order":1,"path":"objects/obj_rato/obj_rato.yy",},
     {"name":"obj_rope","order":4,"path":"objects/obj_rope/obj_rope.yy",},
+    {"name":"obj_wall","order":5,"path":"objects/obj_wall/obj_wall.yy",},
+    {"name":"obj_weapon_dir","order":6,"path":"objects/obj_weapon_dir/obj_weapon_dir.yy",},
     {"name":"obj_weapon_pointer","order":3,"path":"objects/obj_weapon_pointer/obj_weapon_pointer.yy",},
     {"name":"rm_combattest","order":3,"path":"rooms/rm_combattest/rm_combattest.yy",},
     {"name":"snd_click","order":17,"path":"sounds/snd_click/snd_click.yy",},
