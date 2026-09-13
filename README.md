@@ -10,6 +10,11 @@ Ratto CIS 260 Project - V0.01
 
 -Testing viability of physics-based weapons, using gamemakers raycast and joint physics for a mace-like main weapon, could be expanded into multiple weapons if time permits
 
--One empty graybox level with a square for the main character, oval with bounding box for the enemy and (currently not working) physics weapon
+~~-One empty graybox level with a square for the main character, oval with bounding box for the enemy and (currently not working) physics weapon~~
+-Graybox level has a temp enemy, main character with an old sprite, and semi-working weapon in a physics based room
 
-- Please note, that the student will not be able to do anything by next week due to work obligations.
+
+
+
+
+****- Please note, that the student will not be able to do anything by next week due to work obligations. ****
