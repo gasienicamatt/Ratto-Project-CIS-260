@@ -1,10 +1,12 @@
 // Define your distance and rotation angle
-var dist = 64; // Distance from the object
-var rot = point_direction(obj_rato.x,obj_rato.y,obj_weapon_pointer.x,obj_weapon_pointer.y);
+dist = global.swordLength+100;
+
+//angle from the player to the anchor
+rot = point_direction(obj_weapon_holder.x,obj_weapon_holder.y,obj_weapon_pointer.x,obj_weapon_pointer.y);
 
 // Calculate the new X and Y coordinates around the object
-var px = obj_rato.x + lengthdir_x(dist, rot);
-var py = obj_rato.y + lengthdir_y(dist, rot);
+px = obj_weapon_holder.x + lengthdir_x(dist, rot);
+py = obj_weapon_holder.y + lengthdir_y(dist, rot);
 
 // Draw a circle or point at that position
 draw_set_color(c_red);
