@@ -49,9 +49,11 @@
   "name":"Rato",
   "resources":[
     {"id":{"name":"fnt","path":"fonts/fnt/fnt.yy",},},
+    {"id":{"name":"obj_damage_numbers","path":"objects/obj_damage_numbers/obj_damage_numbers.yy",},},
     {"id":{"name":"obj_enemy_parent","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},},
     {"id":{"name":"obj_enemy_sheep","path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},},
     {"id":{"name":"obj_persistent","path":"objects/obj_persistent/obj_persistent.yy",},},
+    {"id":{"name":"obj_prize_balloon","path":"objects/obj_prize_balloon/obj_prize_balloon.yy",},},
     {"id":{"name":"obj_rato","path":"objects/obj_rato/obj_rato.yy",},},
     {"id":{"name":"obj_star","path":"objects/obj_star/obj_star.yy",},},
     {"id":{"name":"obj_sword_wall","path":"objects/obj_sword_wall/obj_sword_wall.yy",},},

@@ -1,5 +1,5 @@
 //Sprite stuff
-image_speed = 0.1;
+base_image_speed = 0.2;
 phy_fixed_rotation = true;
 
 physics_world_update_speed(60);

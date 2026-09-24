@@ -9,9 +9,11 @@
     {"name":"Weapons","order":7,"path":"folders/Sprites/Weapons.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"obj_damage_numbers","order":13,"path":"objects/obj_damage_numbers/obj_damage_numbers.yy",},
     {"name":"obj_enemy_parent","order":2,"path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},
     {"name":"obj_enemy_sheep","order":9,"path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},
     {"name":"obj_persistent","order":7,"path":"objects/obj_persistent/obj_persistent.yy",},
+    {"name":"obj_prize_balloon","order":12,"path":"objects/obj_prize_balloon/obj_prize_balloon.yy",},
     {"name":"obj_rato","order":1,"path":"objects/obj_rato/obj_rato.yy",},
     {"name":"obj_star","order":10,"path":"objects/obj_star/obj_star.yy",},
     {"name":"obj_sword_wall","order":11,"path":"objects/obj_sword_wall/obj_sword_wall.yy",},

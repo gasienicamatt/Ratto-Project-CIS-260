@@ -5,7 +5,7 @@ function scr_sword_rubbery()
 	freq_rat = 4;
 	flop_depth = 0;
 	offset_y = 4;
-	loops = 20;
+	loops = global.setSwordLoops
 	base_offset = offset_y;
 	global.swordLength += 0;
 
@@ -31,7 +31,7 @@ function scr_sword_rubbery()
 
 	repeat(loops)
 	{
-		global.swordLength += 10;
+		global.swordLength += offset_y;
 	
 		base_offset += offset_y;
 	
@@ -54,6 +54,6 @@ function scr_sword_rubbery()
 	{
 		aiming = true;
 	}
-	global.swordLength += 10;
+	global.swordLength += offset_y;
 
 }
