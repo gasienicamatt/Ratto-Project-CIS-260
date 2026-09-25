@@ -8,8 +8,8 @@
   "name":"obj_weapon_holder",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Weapons",
+    "path":"folders/Objects/Weapons.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -35,8 +35,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_rato_hand",
-    "path":"sprites/spr_rato_hand/spr_rato_hand.yy",
+    "name":"spr_mouse_hand",
+    "path":"sprites/spr_mouse_hand/spr_mouse_hand.yy",
   },
   "spriteMaskId":null,
   "visible":true,

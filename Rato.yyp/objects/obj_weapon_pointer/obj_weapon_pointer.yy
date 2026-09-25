@@ -9,8 +9,8 @@
   "name":"obj_weapon_pointer",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Weapons",
+    "path":"folders/Objects/Weapons.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_holder",
-    "path":"sprites/spr_holder/spr_holder.yy",
+    "name":"spr_weapon_holder",
+    "path":"sprites/spr_weapon_holder/spr_weapon_holder.yy",
   },
   "spriteMaskId":null,
   "visible":true,

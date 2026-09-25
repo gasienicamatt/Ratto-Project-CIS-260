@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_sword_rubbery",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"Weapons",
+    "path":"folders/Scripts/Weapons.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

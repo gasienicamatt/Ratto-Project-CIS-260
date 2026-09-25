@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_temp",
-    "path":"sprites/spr_temp/spr_temp.yy",
+    "name":"spr_ico_tem",
+    "path":"sprites/spr_ico_tem/spr_ico_tem.yy",
   },
   "spriteMaskId":null,
   "visible":true,

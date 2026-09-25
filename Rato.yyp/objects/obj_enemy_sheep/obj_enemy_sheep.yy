@@ -6,8 +6,8 @@
   "name":"obj_enemy_sheep",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Enemies",
+    "path":"folders/Objects/Enemies.yy",
   },
   "parentObjectId":{
     "name":"obj_enemy_parent",
@@ -44,8 +44,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_sheep",
-    "path":"sprites/spr_sheep/spr_sheep.yy",
+    "name":"spr_enemy_sheep",
+    "path":"sprites/spr_enemy_sheep/spr_enemy_sheep.yy",
   },
   "spriteMaskId":null,
   "visible":true,

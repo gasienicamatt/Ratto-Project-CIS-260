@@ -9,8 +9,8 @@
   "name":"obj_weapon_dir",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Weapons",
+    "path":"folders/Objects/Weapons.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -34,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite67",
-    "path":"sprites/Sprite67/Sprite67.yy",
+    "name":"sprite_weapon_directdot",
+    "path":"sprites/sprite_weapon_directdot/sprite_weapon_directdot.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -26,7 +26,7 @@
   "origin":6,
   "parent":{
     "name":"Portraits",
-    "path":"folders/Sprites/Portraits.yy",
+    "path":"folders/Sprites/0 LEGACY/Portraits.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

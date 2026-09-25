@@ -6,8 +6,8 @@
   "name":"obj_prize_balloon",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Physics Toys",
+    "path":"folders/Objects/Physics Toys.yy",
   },
   "parentObjectId":null,
   "persistent":false,

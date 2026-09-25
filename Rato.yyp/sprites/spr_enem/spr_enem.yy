@@ -26,7 +26,7 @@
   "origin":9,
   "parent":{
     "name":"Enemies",
-    "path":"folders/Sprites/Enemies.yy",
+    "path":"folders/Sprites/0 LEGACY/Enemies.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

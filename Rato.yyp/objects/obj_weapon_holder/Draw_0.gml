@@ -8,5 +8,5 @@ px = obj_weapon_holder.x + lengthdir_x(5, rot);
 py = obj_weapon_holder.y + lengthdir_y(5, rot);
 draw_sprite(sprite_index,0,px,py)
 
-phy_position_x = obj_rato.x;
-phy_position_y = obj_rato.y-10;
+phy_position_x = obj_player.x;
+phy_position_y = obj_player.y-10;

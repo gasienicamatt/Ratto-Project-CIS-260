@@ -27,7 +27,7 @@
   "origin":0,
   "parent":{
     "name":"Backgrounds",
-    "path":"folders/Sprites/Backgrounds.yy",
+    "path":"folders/Sprites/0 LEGACY/Backgrounds.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
