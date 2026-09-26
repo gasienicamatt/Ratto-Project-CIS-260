@@ -31,7 +31,7 @@ if(parent !=1 && count!=1 && count!=2)
 	//if you want this part of the weapon to sink
 	if mouse_check_button(mb_left)
 	{
-		if point_distance(x,y,obj_weapon_holder.x,obj_weapon_holder.y) > 25
+		if point_distance(x,y,obj_weapon_holder.x,obj_weapon_holder.y) > 250
 		{
 			var rot2 = point_direction(x,y,obj_weapon_holder.x,obj_weapon_holder.y);
 			// Calculate the new X and Y coordinates around the object

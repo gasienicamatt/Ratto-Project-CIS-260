@@ -23,5 +23,5 @@ py = obj_weapon_holder.y + lengthdir_y(dist, rot);
 
 // Draw a circle or point at that position
 draw_set_color(c_white);
-draw_set_alpha(0.4);
+draw_set_alpha(0.8);
 draw_circle(px, py, 4, true);

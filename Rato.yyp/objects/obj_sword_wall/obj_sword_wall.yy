@@ -3,9 +3,8 @@
   "%Name":"obj_sword_wall",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_enemy_parent","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":{"name":"obj_weapon","path":"objects/obj_weapon/obj_weapon.yy",},"eventNum":0,"eventType":4,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
   "name":"obj_sword_wall",
@@ -19,7 +18,7 @@
   "physicsAngularDamping":0.1,
   "physicsDensity":0.0,
   "physicsFriction":0.2,
-  "physicsGroup":1,
+  "physicsGroup":2,
   "physicsKinematic":true,
   "physicsLinearDamping":0.1,
   "physicsObject":true,
@@ -42,5 +41,5 @@
     "path":"sprites/spr_trig_detect/spr_trig_detect.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

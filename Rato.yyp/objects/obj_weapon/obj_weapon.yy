@@ -28,7 +28,7 @@
   "physicsShape":0,
   "physicsShapePoints":[
     {"x":2.0,"y":7.0,},
-    {"x":5.0,"y":7.0,},
+    {"x":3.0,"y":7.0,},
   ],
   "physicsStartAwake":true,
   "properties":[],

@@ -18,7 +18,14 @@ else
 
 if keyboard_check_pressed(ord("R"))
 {
-	global.setSwordLoops+=5;
+	if global.setSwordLoops > 20
+	{
+		global.setSwordLoops=5;
+	}
+	else
+	{
+		global.setSwordLoops+=5;
+	}
 	room_restart();	
 }
 	

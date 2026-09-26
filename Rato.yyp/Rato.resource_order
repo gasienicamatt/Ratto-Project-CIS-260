@@ -16,6 +16,8 @@
   ],
   "ResourceOrderSettings":[
     {"name":"obj_enemy_sheep","order":1,"path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},
+    {"name":"obj_enemy_snakes","order":3,"path":"objects/obj_enemy_snakes/obj_enemy_snakes.yy",},
+    {"name":"obj_enemy_test","order":2,"path":"objects/obj_enemy_test/obj_enemy_test.yy",},
     {"name":"obj_persistent","order":7,"path":"objects/obj_persistent/obj_persistent.yy",},
     {"name":"obj_player","order":1,"path":"objects/obj_player/obj_player.yy",},
     {"name":"obj_wall","order":1,"path":"objects/obj_wall/obj_wall.yy",},
@@ -46,6 +48,7 @@
     {"name":"spr_enemy_slime2","order":3,"path":"sprites/spr_enemy_slime2/spr_enemy_slime2.yy",},
     {"name":"spr_enemy_slime3","order":4,"path":"sprites/spr_enemy_slime3/spr_enemy_slime3.yy",},
     {"name":"spr_enemy_snake1","order":5,"path":"sprites/spr_enemy_snake1/spr_enemy_snake1.yy",},
+    {"name":"spr_enemy_snake2_2","order":9,"path":"sprites/spr_enemy_snake2_2/spr_enemy_snake2_2.yy",},
     {"name":"spr_enemy_snake2","order":6,"path":"sprites/spr_enemy_snake2/spr_enemy_snake2.yy",},
     {"name":"spr_enemy_tem","order":7,"path":"sprites/spr_enemy_tem/spr_enemy_tem.yy",},
     {"name":"spr_ico_rat","order":1,"path":"sprites/spr_ico_rat/spr_ico_rat.yy",},
