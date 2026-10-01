@@ -1,6 +1,6 @@
 depth =-y;
 
-scr_draw_shadow(sprite_width,10,c_black,0.5);
+scr_draw_shadow(sprite_width,10,c_black,1);
 if (obj_weapon_pointer.x < x)
 {
 	face = -1;
