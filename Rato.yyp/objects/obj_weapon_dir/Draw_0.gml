@@ -1,13 +1,13 @@
 // Define your distance and rotation angle
-if mouse_check_button(mb_left) && dist >0
+if mouse_check_button(mb_left)
 {
-	dist-=4;
+	if (dist >5) dist-=5;
 }
 else
 {
 	if (dist < global.swordLength)
 	{
-		dist+=4;	
+		dist+=5;	
 		
 	}
 }

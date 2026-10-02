@@ -7,7 +7,7 @@ function scr_sword_rubbery()
 	offset_y = 4;
 	loops = global.setSwordLoops
 	base_offset = offset_y;
-	global.swordLength += 0;
+	global.swordLength = 0;
 
 	//Holder and rope
 	_holder = instance_create_depth(x,y-10,-9,obj_weapon_holder);
@@ -59,5 +59,7 @@ function scr_sword_rubbery()
 		aiming = true;
 	}
 	global.swordLength += offset_y;
+	
+	global.swordLength += 5;
 
 }

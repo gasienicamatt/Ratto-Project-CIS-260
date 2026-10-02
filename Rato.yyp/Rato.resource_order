@@ -15,6 +15,7 @@
     {"name":"Weapon","order":18,"path":"folders/Sprites/Weapon.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"fnt_kiwi","order":1,"path":"fonts/fnt_kiwi/fnt_kiwi.yy",},
     {"name":"obj_enemy_sheep","order":1,"path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},
     {"name":"obj_enemy_snakes","order":3,"path":"objects/obj_enemy_snakes/obj_enemy_snakes.yy",},
     {"name":"obj_enemy_test","order":2,"path":"objects/obj_enemy_test/obj_enemy_test.yy",},

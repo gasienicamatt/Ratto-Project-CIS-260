@@ -40,11 +40,11 @@
     {"$GMFolder":"","%Name":"Timelines","folderPath":"folders/Timelines.yy","name":"Timelines","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Video Player","folderPath":"folders/Video Player.yy","name":"Video Player","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
-  "ForcedPrefabProjectReferences":[],
+  "ForcedPrefabProjectReferences":[
+    {"link":"io.gamemaker.sdfshaders-1.0.0","name":"io.gamemaker.sdfshaders-1.0.0","path":"io.gamemaker.sdfshaders-1.0.0.yyp",},
+  ],
   "IncludedFiles":[
     {"$GMIncludedFile":"","%Name":"fnt.yy","CopyToMask":-1,"filePath":"datafiles","name":"fnt.yy","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"intro.webm","CopyToMask":-1,"filePath":"datafiles","name":"intro.webm","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
-    {"$GMIncludedFile":"","%Name":"king.webm","CopyToMask":-1,"filePath":"datafiles","name":"king.webm","resourceType":"GMIncludedFile","resourceVersion":"2.0",},
   ],
   "isEcma":false,
   "LibraryEmitters":[],
@@ -53,6 +53,7 @@
   },
   "name":"Rato",
   "resources":[
+    {"id":{"name":"fnt_kiwi","path":"fonts/fnt_kiwi/fnt_kiwi.yy",},},
     {"id":{"name":"fnt","path":"fonts/fnt/fnt.yy",},},
     {"id":{"name":"obj_enemy_parent","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},},
     {"id":{"name":"obj_enemy_sheep","path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},},

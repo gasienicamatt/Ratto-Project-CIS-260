@@ -24,7 +24,7 @@ if keyboard_check_pressed(ord("R"))
 	}
 	else
 	{
-		global.setSwordLoops+=5;
+		global.setSwordLoops+=1;
 	}
 	room_restart();	
 }
