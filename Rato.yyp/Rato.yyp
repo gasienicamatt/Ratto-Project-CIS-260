@@ -33,6 +33,7 @@
     {"$GMFolder":"","%Name":"Enemies","folderPath":"folders/Sprites/0 LEGACY/Enemies.yy","name":"Enemies","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Player","folderPath":"folders/Sprites/0 LEGACY/Player.yy","name":"Player","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Portraits","folderPath":"folders/Sprites/0 LEGACY/Portraits.yy","name":"Portraits","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"Backgrounds","folderPath":"folders/Sprites/Backgrounds.yy","name":"Backgrounds","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Icons","folderPath":"folders/Sprites/Icons.yy","name":"Icons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Triggers","folderPath":"folders/Sprites/Triggers.yy","name":"Triggers","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Weapon","folderPath":"folders/Sprites/Weapon.yy","name":"Weapon","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -72,6 +73,7 @@
     {"id":{"name":"obj_weapon_trail","path":"objects/obj_weapon_trail/obj_weapon_trail.yy",},},
     {"id":{"name":"obj_weapon","path":"objects/obj_weapon/obj_weapon.yy",},},
     {"id":{"name":"rm_combattest","path":"rooms/rm_combattest/rm_combattest.yy",},},
+    {"id":{"name":"rm_worldmap","path":"rooms/rm_worldmap/rm_worldmap.yy",},},
     {"id":{"name":"rm0","path":"rooms/rm0/rm0.yy",},},
     {"id":{"name":"scr_draw_reset","path":"scripts/scr_draw_reset/scr_draw_reset.yy",},},
     {"id":{"name":"scr_draw_shadow","path":"scripts/scr_draw_shadow/scr_draw_shadow.yy",},},
@@ -89,6 +91,7 @@
     {"id":{"name":"snd_step","path":"sounds/snd_step/snd_step.yy",},},
     {"id":{"name":"snd_upgrade","path":"sounds/snd_upgrade/snd_upgrade.yy",},},
     {"id":{"name":"snd_wrong","path":"sounds/snd_wrong/snd_wrong.yy",},},
+    {"id":{"name":"bg_worldmap","path":"sprites/bg_worldmap/bg_worldmap.yy",},},
     {"id":{"name":"spr_camera_edge","path":"sprites/spr_camera_edge/spr_camera_edge.yy",},},
     {"id":{"name":"spr_enem_big","path":"sprites/spr_enem_big/spr_enem_big.yy",},},
     {"id":{"name":"spr_enem","path":"sprites/spr_enem/spr_enem.yy",},},
@@ -139,6 +142,7 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm0","path":"rooms/rm0/rm0.yy",},},
     {"roomId":{"name":"rm_combattest","path":"rooms/rm_combattest/rm_combattest.yy",},},
+    {"roomId":{"name":"rm_worldmap","path":"rooms/rm_worldmap/rm_worldmap.yy",},},
   ],
   "templateType":null,
   "TextureGroups":[

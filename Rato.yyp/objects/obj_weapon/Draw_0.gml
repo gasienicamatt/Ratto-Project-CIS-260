@@ -1,5 +1,10 @@
 
-if(parent !=1 && count!=1 && count!=2)
+var dist = offset; // Distance from the object
+var rot = point_direction(x,y,obj_weapon_dir.px,obj_weapon_dir.py);
+
+if (count == 1) draw_sprite_ext(spr_mouse_hand,0,x+lengthdir_x(3,rot),y+lengthdir_y(3,rot),1,1,0,c_gray,1);
+
+if(parent !=1 && count!=1)
 {
 	if (count > (floor(global.setSwordLoops/2))&& phy_speed>10)
 	{
@@ -23,10 +28,6 @@ if (count == 1) draw_sprite(spr_mouse_hand,0,x,y);
 
 
 //physics_draw_debug();
- 
-
-var dist = offset; // Distance from the object
-var rot = point_direction(x,y,obj_weapon_dir.px,obj_weapon_dir.py);
 	
 	
 //draw text
