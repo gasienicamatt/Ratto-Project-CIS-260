@@ -8,12 +8,9 @@ if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy
 {
 	var enemy = collision_circle(x,y,4,obj_enemy_parent,false,true);
 	
-	enemy.hp -= floor(phy_speed);
+	enemy.dmgStack += floor(phy_speed);
+	enemy.dmgTimer = 4;
 	enemy.showBarTimer = 120;
-	with instance_create_depth(x,y,-999,obj_weapon_damage_numbers)
-	{
-		dmg = floor(other.phy_speed);	
-	}
 	instance_create_depth(x,y,0,obj_weapon_hit);
 	
 	//set a timer so the ball doesn't keep colliding indefinitely

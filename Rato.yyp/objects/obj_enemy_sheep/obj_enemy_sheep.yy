@@ -17,7 +17,7 @@
   "physicsAngularDamping":0.1,
   "physicsDensity":50.0,
   "physicsFriction":5.0,
-  "physicsGroup":1,
+  "physicsGroup":-2,
   "physicsKinematic":false,
   "physicsLinearDamping":2.0,
   "physicsObject":true,

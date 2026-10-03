@@ -25,7 +25,16 @@ Ratto CIS 260 Project - V0.01
 
 
 
+10.3.2026
 
-
-\*\*\*\*- Please note, that the student will not be able to do anything by next week due to work obligations. \*\*\*\*
+* More small tweaks(physics, movement, some small visual hickups)
+* Changed the way health bars are displayed to prevent screen clutter(the boxes may still be moved to the side instead of following the enemy)
+* Added a basic map screen, not much interaction as of right now
+* Added support for enemy movement
+* Separated collision and hurt boxes. Now both player and the enemy will have a box for movement(to prevent them from clipping through each other and the walls) and their own hurtbox (for detecting player attacks)
+* Changed the graphic for hit markers, instead of fading they now get deleted on the last frame of their animation
+* A lot of code cleanup, especially for the player, drawing, movement, collision, debug, and other behaviors have been split into separate scripts. Other code cleanup 
+* Damage now buffer and combines into a single displayed value to reduce visual noise. When a hit is detected, the buffer runs for 4 frames and collects all damage values.
+* Player health bar is now displayed, the player can get damaged and die which returns the player to the map screen
+* 
 
