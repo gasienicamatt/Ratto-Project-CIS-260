@@ -1,4 +1,9 @@
 
+if instance_exists(obj_player)
+{
+	depth = obj_player.depth -1;	
+}
+
 var dist = offset; // Distance from the object
 var rot = point_direction(x,y,obj_weapon_dir.px,obj_weapon_dir.py);
 

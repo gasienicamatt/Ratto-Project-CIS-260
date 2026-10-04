@@ -1,17 +1,8 @@
 //Move enemy with the oval
 if instance_exists(enemyId)
 {
-	if (image_xscale ==1)
-	{
-		image_xscale = floor(enemyWidth / 10);
-		image_yscale = floor(enemyHeight / 10);
-	}
-	else
-	{
-		image_xscale = random_range(1,5);	
-	}
 	enemyId.phy_position_x = phy_position_x;
-	enemyId.phy_position_y = phy_position_y+10;
+	enemyId.phy_position_y = phy_position_y;
 	
 	target_x = xstart + lengthdir_x(radius,angle);
 	target_y = ystart + lengthdir_y(radius,angle);
