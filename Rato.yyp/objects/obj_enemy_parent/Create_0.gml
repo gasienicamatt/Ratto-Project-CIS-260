@@ -10,6 +10,7 @@ maxHp = hp;
 //create movement collission
 with instance_create_depth(x,y,0,obj_enemy_movementoval)
 {
+	other.myOval = id;
 	enemyId = other.id;	
 	enemyWidth = other.sprite_width;
 	enemyHeight = other.sprite_height;
