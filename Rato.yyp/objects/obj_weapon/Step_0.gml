@@ -7,7 +7,7 @@ if hurt_timer > 0
 if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy_speed > 5 && !mouse_check_button(mb_left))
 {
 	var enemy = collision_circle(x,y,4,obj_enemy_parent,false,true);
-	
+	enemy.hit = true;
 	enemy.dmgStack += floor(phy_speed);
 	enemy.dmgTimer = 4;
 	enemy.showBarTimer = 120;

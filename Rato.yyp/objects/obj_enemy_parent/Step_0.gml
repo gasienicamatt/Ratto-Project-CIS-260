@@ -1,7 +1,7 @@
 depth =-y;
 if hp <= 0
 {
-	instance_destroy();	
+	state = scr_enemy_state_die;
 }
 if showBarTimer > 0
 {
@@ -26,3 +26,5 @@ else
 		dmgTimer = -10;	
 	}
 }
+
+state();

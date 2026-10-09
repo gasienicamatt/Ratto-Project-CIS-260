@@ -1,6 +1,6 @@
-function scr_enemy_state_idle(instanceName)
+function scr_enemy_state_idle()
 {
-	if instanceName == object_get_name(obj_enemy_sheep)
+	if object_get_name(object_index) == object_get_name(obj_enemy_sheep)
 	{
 		scr_enemy_idle_peaceful_roam();
 	}

@@ -1,11 +1,22 @@
 phy_fixed_rotation = true;
 depth = -y;
 image_speed = 0.1;
+hit = false;
 
 dmgStack = 0;
 dmgTimer = -10;
 showBarTimer =0;
 maxHp = hp;
+state = scr_enemy_state_idle;
+
+timer1 = 0;
+timer2 = 0;
+timer3 = 0;
+
+xTarget = 0;
+yTarget = 0;
+spd = 0;
+
 
 //create movement collission
 with instance_create_depth(x,y,0,obj_enemy_movementoval)
