@@ -125,6 +125,7 @@
     {"id":{"name":"spr_enemy_sheep_death","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},},
     {"id":{"name":"spr_enemy_sheep_eating","path":"sprites/spr_enemy_sheep_eating/spr_enemy_sheep_eating.yy",},},
     {"id":{"name":"spr_enemy_sheep_idle","path":"sprites/spr_enemy_sheep_idle/spr_enemy_sheep_idle.yy",},},
+    {"id":{"name":"spr_enemy_sheep_panic","path":"sprites/spr_enemy_sheep_panic/spr_enemy_sheep_panic.yy",},},
     {"id":{"name":"spr_enemy_sheep_walking","path":"sprites/spr_enemy_sheep_walking/spr_enemy_sheep_walking.yy",},},
     {"id":{"name":"spr_enemy_slime1","path":"sprites/spr_enemy_slime1/spr_enemy_slime1.yy",},},
     {"id":{"name":"spr_enemy_slime2","path":"sprites/spr_enemy_slime2/spr_enemy_slime2.yy",},},

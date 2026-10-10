@@ -70,6 +70,7 @@
     {"name":"spr_enemy_shadow","order":10,"path":"sprites/spr_enemy_shadow/spr_enemy_shadow.yy",},
     {"name":"spr_enemy_sheep_eating","order":1,"path":"sprites/spr_enemy_sheep_eating/spr_enemy_sheep_eating.yy",},
     {"name":"spr_enemy_sheep_idle","order":2,"path":"sprites/spr_enemy_sheep_idle/spr_enemy_sheep_idle.yy",},
+    {"name":"spr_enemy_sheep_panic","order":4,"path":"sprites/spr_enemy_sheep_panic/spr_enemy_sheep_panic.yy",},
     {"name":"spr_enemy_sheep_walking","order":3,"path":"sprites/spr_enemy_sheep_walking/spr_enemy_sheep_walking.yy",},
     {"name":"spr_enemy_slime1","order":2,"path":"sprites/spr_enemy_slime1/spr_enemy_slime1.yy",},
     {"name":"spr_enemy_slime2","order":3,"path":"sprites/spr_enemy_slime2/spr_enemy_slime2.yy",},
