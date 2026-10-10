@@ -36,5 +36,11 @@ Ratto CIS 260 Project - V0.01
 * A lot of code cleanup, especially for the player, drawing, movement, collision, debug, and other behaviors have been split into separate scripts. Other code cleanup 
 * Damage now buffer and combines into a single displayed value to reduce visual noise. When a hit is detected, the buffer runs for 4 frames and collects all damage values.
 * Player health bar is now displayed, the player can get damaged and die which returns the player to the map screen
-* 
 
+10.08.2026
+* Enemies can now use states for their AI behavior. This allows them to have a sort of personality and gives the player something to keep track of. Each enemy will have their own set of behaviors but the base code will be inherited from its enemy parent.
+* Added sprites for the sheep enemy, it now walks, has a panic animation for when it’s hurt, and has a “dying” animation for when its health hits 0.
+
+
+10.10.2026
+* Changed some sprites to make sure they display better
