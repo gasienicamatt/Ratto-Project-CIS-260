@@ -40,5 +40,5 @@
     "path":"sprites/spr_trig/spr_trig.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

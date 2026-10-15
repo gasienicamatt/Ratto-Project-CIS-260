@@ -16,10 +16,7 @@ function scr_player_draw()
 	draw_sprite_ext(sprite_index,-1,x,y,face,1,0,c_white,1);
 	
 	//check for movement and animate accordingly
-	var key_right = keyboard_check(vk_right);
-	var key_left = keyboard_check(vk_left);
-	var key_down =  keyboard_check(vk_down);
-	var key_up =  keyboard_check(vk_up);
+	scr_controls();
 	
 	if (key_right || key_left || key_up || key_down)
 	{

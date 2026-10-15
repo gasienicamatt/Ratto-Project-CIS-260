@@ -1,8 +1,7 @@
 
 draw_set_alpha(1);
-draw_set_font(fnt_kiwi);
-draw_set_color(c_white);
-draw_text(x,y,string(dmg));
+text = "[scale,2][white][alpha<1>][wave][rainbow]"+string(dmg);
+draw_text_scribble(x, y, text);
 scr_draw_reset();
 
 y--;
