@@ -7,8 +7,14 @@ function scr_player_create()
 	hp = global.hp;
 	maxHp = global.hp;
 	
+	//combat vars
+	sheath = true;
+	
 	//lock in place
 	phy_fixed_rotation = true;
+	
+	//Create weapon holder
+	instance_create_depth(0,0,0,obj_weapon_pointer);
 
 	//update physics world (60/30 looks decent)
 	physics_world_update_speed(60);

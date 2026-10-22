@@ -28,7 +28,7 @@ if(parent !=1 && count!=1)
 if (count == 1) draw_sprite(spr_mouse_hand,0,x,y);
 
 //if you want this part of the weapon to sink
-if mouse_check_button(mb_left)
+if (obj_player.sheath == true)
 {
 	//contract
 	//move each ball towards the holder if it's far away

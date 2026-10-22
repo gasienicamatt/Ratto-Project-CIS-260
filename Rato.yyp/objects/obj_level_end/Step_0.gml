@@ -1,4 +1,4 @@
-if !instance_exists(obj_enemy_parent)
+if !instance_exists(obj_enemy_parent) && alarm_get(0) == -1
 {
-	room_goto(rm_worldmap);	
+	alarm[0]=200;
 }

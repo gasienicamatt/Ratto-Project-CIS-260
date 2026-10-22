@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"scr_player_movement",
   "parent":{
-    "name":"Player",
-    "path":"folders/Scripts/Player.yy",
+    "name":"Player Movement",
+    "path":"folders/Scripts/Player/Player Movement.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",

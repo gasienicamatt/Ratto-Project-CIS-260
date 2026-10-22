@@ -4,7 +4,7 @@ if hurt_timer > 0
 }
 
 //detect collissions with enemies if the ball moves above it's harmeless speed
-if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy_speed > 5 && !mouse_check_button(mb_left))
+if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy_speed > 5 && obj_player.sheath == false)
 {
 	var enemy = collision_circle(x,y,4,obj_enemy_parent,false,true);
 	enemy.hit = true;

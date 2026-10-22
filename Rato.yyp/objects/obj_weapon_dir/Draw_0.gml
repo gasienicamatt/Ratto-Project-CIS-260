@@ -1,5 +1,5 @@
 // Define your distance and rotation angle
-if mouse_check_button(mb_left)
+if obj_player.sheath == true
 {
 	if (dist >5) dist-=5;
 }
