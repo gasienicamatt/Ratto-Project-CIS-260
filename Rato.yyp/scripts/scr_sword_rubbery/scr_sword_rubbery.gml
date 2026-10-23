@@ -4,7 +4,7 @@ function scr_sword_rubbery()
 	damp_rat = 1;
 	count = 1;
 	freq_rat = 4;
-	offset_y = 6;
+	offset_y = global.swordJointOffset;
 	loops = global.setSwordLoops
 	base_offset = offset_y;
 	global.swordLength = 0;

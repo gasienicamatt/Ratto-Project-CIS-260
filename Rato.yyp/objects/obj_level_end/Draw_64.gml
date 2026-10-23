@@ -3,7 +3,7 @@
 
 if (alarm_get(0) != -1)
 {
-	text = scribble("[wave][c_red][c_rainbow][scale, 2]You Did It![/wave]");
+	text = scribble("[wave][c_red][rainbow][scale, 2]You Did It![/wave]");
 	text.starting_format("fnt_kiwi", 0xFFFFFF);
 	text.draw(320, 180);
 }

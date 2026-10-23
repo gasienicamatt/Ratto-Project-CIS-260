@@ -22,6 +22,8 @@ spd = 0;
 with instance_create_depth(x,y,0,obj_enemy_movementoval)
 {
 	other.myOval = id;
+	friction = other.friction;
+	phy_linear_damping = other.phy_linear_damping;
 	enemyId = other.id;	
 	enemyWidth = other.sprite_width;
 	enemyHeight = other.sprite_height;

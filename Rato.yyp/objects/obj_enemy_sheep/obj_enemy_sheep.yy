@@ -9,7 +9,7 @@
   "managed":true,
   "name":"obj_enemy_sheep",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_enemy_parent","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},"propertyId":{"name":"contactDmg","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"0",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_enemy_parent","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},"propertyId":{"name":"contactDmg","path":"objects/obj_enemy_parent/obj_enemy_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"5",},
   ],
   "parent":{
     "name":"Enemies",
@@ -25,7 +25,7 @@
   "physicsFriction":5.0,
   "physicsGroup":-2,
   "physicsKinematic":false,
-  "physicsLinearDamping":2.0,
+  "physicsLinearDamping":4.0,
   "physicsObject":true,
   "physicsRestitution":0.1,
   "physicsSensor":false,

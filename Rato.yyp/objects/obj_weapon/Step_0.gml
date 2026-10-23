@@ -18,8 +18,9 @@ if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy
 	//show_debug_message("Star Spawned  x:"+string(x)+"  y:"+string(y)+"  spd" +string(floor(phy_speed)));
 }
 
-if keyboard_check(vk_space)
+//Fallback in case of physics bug
+if point_distance(phy_position_x,phy_position_y,obj_weapon_holder.x,obj_weapon_holder.y) > count * global.swordJointOffset + 20
 {
-	image_xscale +=0.1;
-	image_yscale +=0.1;
+	phy_position_x = obj_weapon_holder.phy_position_x;
+	phy_position_y = obj_weapon_holder.phy_position_y;
 }

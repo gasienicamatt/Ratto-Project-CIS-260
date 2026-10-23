@@ -1,0 +1,1 @@
+/// @description damage timer so you don't get contact damaged to death

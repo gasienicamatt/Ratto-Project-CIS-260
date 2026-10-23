@@ -5,7 +5,7 @@ if instance_exists(obj_player)
 }
 
 var dist = offset; // Distance from the object
-var rot = point_direction(x,y,obj_weapon_dir.px,obj_weapon_dir.py);
+var rot = point_direction(x,y,mouse_x,mouse_y);
 
 //if the ball is not the first ball do not draw it
 if(parent !=1 && count!=1)
@@ -18,14 +18,32 @@ if(parent !=1 && count!=1)
 	var len = 10;
 	var dir = point_direction(0, 0, phy_speed_x, phy_speed_y);
 
-	draw_set_colour(c_aqua);
-	draw_circle(x,y,3,false);
+	if !(obj_player.sheath == true)
+	{
+		draw_set_colour(c_aqua);
+		draw_circle(x,y,3,false);
+	}
+
 	scr_draw_reset();
 	
 }
 
 //draw mouse hand in place of the first sphere 
-if (count == 1) draw_sprite(spr_mouse_hand,0,x,y);
+if (count == 1) 
+{
+	if obj_player.sheath == true
+	{
+		if count == 1
+		{
+			draw_set_colour(c_aqua);
+			draw_sprite(spr_mouse_hand,0,obj_player.x,obj_player.y-10);
+		}
+	}
+	else
+	{
+		draw_sprite(spr_mouse_hand,0,x,y);
+	}
+}
 
 //if you want this part of the weapon to sink
 if (obj_player.sheath == true)
@@ -50,9 +68,43 @@ if (obj_player.sheath == true)
 else
 {
 	// Calculate the new X and Y coordinates around the object
-	var px = lengthdir_x(15, rot);
-	var py = lengthdir_y(15, rot);
-	physics_apply_force(phy_com_x, phy_com_y, px, py);
+	
+	//var rotOffset = (instance_number(obj_weapon) -count+1);
+	var mouseAngle = point_direction(obj_weapon_holder.phy_position_x,obj_weapon_holder.phy_position_y,mouse_x,mouse_y);
+	var mouseDist = count * global.swordJointOffset;
+	
+	var targX =obj_weapon_holder.phy_position_x + lengthdir_x(mouseDist,mouseAngle);
+	var targY =obj_weapon_holder.phy_position_y + lengthdir_y(mouseDist,mouseAngle);
+	
+	if count == instance_number(obj_weapon)
+	{
+		draw_circle_colour(targX,targY,3,c_red,c_red,false);
+	}
+	
+	if point_distance(phy_position_x,phy_position_y,targX,targY) >10
+	{
+		var px = lengthdir_x(15, rot);
+		var py = lengthdir_y(15, rot);
+		physics_apply_force(phy_com_x, phy_com_y, px, py);
+		show_debug_message("Strong force");
+	}
+	else
+	 {
+		if phy_speed < 0.1
+		{
+			var px = lengthdir_x(1, rot);
+			var py = lengthdir_y(1, rot);
+			physics_apply_force(phy_com_x, phy_com_y, px, py);
+		}
+		else
+		{
+			var px = lengthdir_x(10, rot);
+			var py = lengthdir_y(10, rot);
+			physics_apply_force(phy_com_x, phy_com_y, px, py);
+			show_debug_message("Weak force");
+		}
+	}
+	
 }
 
 //draw debug order

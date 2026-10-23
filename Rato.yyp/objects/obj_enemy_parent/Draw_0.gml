@@ -1,5 +1,5 @@
 
-if xprevious < x
+if myOval.phy_speed_x > 0
 {
 	draw_sprite_ext(sprite_index,-1,x,y,1,1,0,c_white,1);
 }

@@ -12,6 +12,29 @@ function scr_player_draw()
 		face = (obj_weapon_pointer.x < x) ? -1 : 1;
 	}
 
+	//Pick which sprite to draw
+	
+	if obj_player_movementoval.alarm[0] !=-1
+	{
+		sprite_index = spr_mouse_hurt;
+		if obj_player_movementoval.phy_speed_x < 0
+		{
+			face = -1;	
+		}
+		else
+		{
+			face = 1;
+		}
+	}
+	else
+	{
+		if instance_exists(obj_weapon_pointer)
+		{
+			face = (obj_weapon_pointer.x < x) ? -1 : 1;
+		}
+		sprite_index = spr_mouse;	
+	}
+
 	//draw the charcater
 	draw_sprite_ext(sprite_index,-1,x,y,face,1,0,c_white,1);
 	
