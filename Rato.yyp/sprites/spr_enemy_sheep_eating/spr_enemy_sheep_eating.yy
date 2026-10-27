@@ -26,8 +26,8 @@
   "nineSlice":null,
   "origin":7,
   "parent":{
-    "name":"Sheep Sprites",
-    "path":"folders/Sprites/0 LEGACY/Enemies/Sheep Sprites.yy",
+    "name":"Sheep",
+    "path":"folders/Sprites/Enemies/Forest/Sheep.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

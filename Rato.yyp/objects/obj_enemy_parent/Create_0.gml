@@ -8,6 +8,7 @@ dmgTimer = -10;
 showBarTimer =0;
 maxHp = hp;
 state = scr_enemy_state_idle;
+deathState = scr_enemy_state_die;
 
 timer1 = 0;
 timer2 = 0;
@@ -27,4 +28,7 @@ with instance_create_depth(x,y,0,obj_enemy_movementoval)
 	enemyId = other.id;	
 	enemyWidth = other.sprite_width;
 	enemyHeight = other.sprite_height;
+	physics_set_density(id, physics_get_density(other.id));
+	phy_active = false;
+	phy_active = true;
 }

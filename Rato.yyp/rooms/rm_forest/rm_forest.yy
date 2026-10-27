@@ -39,6 +39,8 @@
     {"name":"inst_6FF82A17","path":"rooms/rm_forest/rm_forest.yy",},
     {"name":"inst_2B322967","path":"rooms/rm_forest/rm_forest.yy",},
     {"name":"inst_21391C56","path":"rooms/rm_forest/rm_forest.yy",},
+    {"name":"inst_526AA3C9","path":"rooms/rm_forest/rm_forest.yy",},
+    {"name":"inst_76ECD66D","path":"rooms/rm_forest/rm_forest.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -76,6 +78,8 @@
         {"$GMRInstance":"v4","%Name":"inst_6FF82A17","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_6FF82A17","objectId":{"name":"obj_enemy_sheep","path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":320.0,"y":992.0,},
         {"$GMRInstance":"v4","%Name":"inst_2B322967","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2B322967","objectId":{"name":"obj_enemy_sheep","path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":192.0,"y":992.0,},
         {"$GMRInstance":"v4","%Name":"inst_21391C56","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_21391C56","objectId":{"name":"obj_enemy_sheep","path":"objects/obj_enemy_sheep/obj_enemy_sheep.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":288.0,"y":1056.0,},
+        {"$GMRInstance":"v4","%Name":"inst_526AA3C9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_526AA3C9","objectId":{"name":"obj_enemy_mole","path":"objects/obj_enemy_mole/obj_enemy_mole.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1376.0,"y":1248.0,},
+        {"$GMRInstance":"v4","%Name":"inst_76ECD66D","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_76ECD66D","objectId":{"name":"obj_enemy_mole","path":"objects/obj_enemy_mole/obj_enemy_mole.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1824.0,"y":1440.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Tiles_Col","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_Col","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":96,"SerialiseWidth":160,"TileCompressedData":[
           -40,-2147483648,1,10,-18,78,2,11,10,-18,78,2,11,10,-18,78,1,11,-100,-2147483648,2,1879048270,61,-16,

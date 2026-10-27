@@ -21,6 +21,8 @@ if instance_exists(obj_player)
 		
 		with instance_create_depth(obj_player.phy_position_x,obj_player.phy_position_y-30,-999,obj_weapon_damage_numbers)
 		{
+			killTimer = 50;
+			txtEffect = "[c_red][scale, "+ string(1+(other.enemyDmg /10)) +"]"
 			dmg = other.enemyDmg;	
 		}
 		

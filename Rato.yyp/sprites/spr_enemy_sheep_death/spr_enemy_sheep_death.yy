@@ -23,6 +23,7 @@
     {"$GMSpriteFrame":"v1","%Name":"336f727a-ec03-492c-b254-e93ff3dec452","name":"336f727a-ec03-492c-b254-e93ff3dec452","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"a9511930-600b-4a3a-a9c6-09481281721d","name":"a9511930-600b-4a3a-a9c6-09481281721d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"521894b6-c7ea-4fe6-b46e-36480f1269ab","name":"521894b6-c7ea-4fe6-b46e-36480f1269ab","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"be0a9f91-66e6-4097-8bb0-d15423c08899","name":"be0a9f91-66e6-4097-8bb0-d15423c08899","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"0a4727ed-1a50-45f8-b24b-4606cac2b0a4","name":"0a4727ed-1a50-45f8-b24b-4606cac2b0a4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"2a26091f-5ca7-4ad8-ae80-715262a68a11","name":"2a26091f-5ca7-4ad8-ae80-715262a68a11","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
     {"$GMSpriteFrame":"v1","%Name":"a523ace3-017b-4b4c-b49d-04f3d992ce47","name":"a523ace3-017b-4b4c-b49d-04f3d992ce47","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
@@ -40,8 +41,8 @@
   "nineSlice":null,
   "origin":7,
   "parent":{
-    "name":"Sheep Sprites",
-    "path":"folders/Sprites/0 LEGACY/Enemies/Sheep Sprites.yy",
+    "name":"Sheep",
+    "path":"folders/Sprites/Enemies/Forest/Sheep.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
@@ -64,7 +65,7 @@
     },
     "eventStubScript":null,
     "eventToFunction":{},
-    "length":16.0,
+    "length":17.0,
     "lockOrigin":false,
     "moments":{
       "$KeyframeStore<MomentsEventKeyframe>":"",
@@ -117,20 +118,23 @@
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"521894b6-c7ea-4fe6-b46e-36480f1269ab","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
               },"Disabled":false,"id":"a1dd8003-c4ba-4d2e-887a-685adeb7a046","IsCreationKey":false,"Key":10.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"be0a9f91-66e6-4097-8bb0-d15423c08899","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"14bbe32b-c0b2-4ef5-9699-82cdb9d7bde6","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+            {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0a4727ed-1a50-45f8-b24b-4606cac2b0a4","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"5fa25c27-ecb2-46fc-813a-ea40a5fe1da2","IsCreationKey":false,"Key":11.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+              },"Disabled":false,"id":"5fa25c27-ecb2-46fc-813a-ea40a5fe1da2","IsCreationKey":false,"Key":12.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"2a26091f-5ca7-4ad8-ae80-715262a68a11","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"9bb95543-58e5-411d-a4b6-3e4b16764446","IsCreationKey":false,"Key":12.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+              },"Disabled":false,"id":"9bb95543-58e5-411d-a4b6-3e4b16764446","IsCreationKey":false,"Key":13.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"a523ace3-017b-4b4c-b49d-04f3d992ce47","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"177b15bf-8c12-4dac-8fd4-479a3f8510ba","IsCreationKey":false,"Key":13.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+              },"Disabled":false,"id":"177b15bf-8c12-4dac-8fd4-479a3f8510ba","IsCreationKey":false,"Key":14.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"72100ab6-58fe-4d55-bcda-56bf06b9fc92","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"1ad7b5f1-503e-4b52-b7f7-f110f9b26a3a","IsCreationKey":false,"Key":14.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+              },"Disabled":false,"id":"1ad7b5f1-503e-4b52-b7f7-f110f9b26a3a","IsCreationKey":false,"Key":15.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
                 "0":{"$SpriteFrameKeyframe":"","Id":{"name":"b038b292-9148-4ed8-bd9e-1c2eff4932cf","path":"sprites/spr_enemy_sheep_death/spr_enemy_sheep_death.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"8c5135b1-ad70-4c61-a4cb-e5ab0e4754e1","IsCreationKey":false,"Key":15.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+              },"Disabled":false,"id":"8c5135b1-ad70-4c61-a4cb-e5ab0e4754e1","IsCreationKey":false,"Key":16.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

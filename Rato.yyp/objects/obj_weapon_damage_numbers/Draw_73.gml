@@ -1,12 +1,16 @@
+//[fnt_kiwi_shadow][scale,2][white][alpha<1>][wave][rainbow]
 
-draw_set_alpha(1);
-text = "[scale,2][white][alpha<1>][wave][rainbow]"+string(dmg);
-draw_text_scribble(x, y, text);
-scr_draw_reset();
+text = "[alpha,"+string(alpha)+"][fnt_kiwi_shadow][wave]"+txtEffect+string(dmg);
 
+myText = scribble(text);
+
+
+//scr_draw_reset();
 y--;
 
-if point_distance(xstart,ystart,x,y) > 40
+if point_distance(xstart,ystart,x,y) > killTimer
 {
 	instance_destroy();	
 }
+
+myText.draw(x,y);
