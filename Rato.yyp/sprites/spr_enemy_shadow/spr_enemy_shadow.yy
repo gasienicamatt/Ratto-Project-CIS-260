@@ -23,7 +23,7 @@
   ],
   "name":"spr_enemy_shadow",
   "nineSlice":null,
-  "origin":4,
+  "origin":9,
   "parent":{
     "name":"Enemies",
     "path":"folders/Sprites/0 LEGACY/Enemies.yy",
@@ -76,7 +76,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":16,
-    "yorigin":5,
+    "yorigin":55,
   },
   "swatchColours":null,
   "swfPrecision":2.525,

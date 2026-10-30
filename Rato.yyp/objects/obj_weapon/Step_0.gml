@@ -7,15 +7,18 @@ if hurt_timer > 0
 if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy_speed > 5 && obj_player.sheath == false)
 {
 	var enemy = collision_circle(x,y,4,obj_enemy_parent,false,true);
-	enemy.hit = true;
-	enemy.dmgStack += floor(phy_speed);
-	enemy.dmgTimer = 4;
-	enemy.showBarTimer = 120;
-	instance_create_depth(x,y,0,obj_weapon_hit);
+	if enemy.phy_active == true
+	{
+		enemy.hit = true;
+		enemy.dmgStack += floor(phy_speed);
+		enemy.dmgTimer = 4;
+		enemy.showBarTimer = 120;
+		instance_create_depth(x,y,0,obj_weapon_hit);
 	
-	//set a timer so the ball doesn't keep colliding indefinitely
-	hurt_timer = 10;	
-	//show_debug_message("Star Spawned  x:"+string(x)+"  y:"+string(y)+"  spd" +string(floor(phy_speed)));
+		//set a timer so the ball doesn't keep colliding indefinitely
+		hurt_timer = 10;	
+		//show_debug_message("Star Spawned  x:"+string(x)+"  y:"+string(y)+"  spd" +string(floor(phy_speed)));
+	}
 }
 
 //Fallback in case of physics bug

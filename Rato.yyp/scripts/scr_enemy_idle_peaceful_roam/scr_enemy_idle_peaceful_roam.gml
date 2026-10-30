@@ -28,7 +28,6 @@ function scr_enemy_idle_peaceful_roam()
 					run =	true;	
 				}
 			}
-			//show_debug_message("Target set to x:"+string(xTarget)+"  y:"+string(yTarget));
 		}
 		else
 		{
@@ -42,7 +41,7 @@ function scr_enemy_idle_peaceful_roam()
 		if chance < 1
 		{
 			if (sprite_index != spr_enemy_sheep_walking) sprite_index = spr_enemy_sheep_walking;
-			//show_debug_message("Moving towards the target");
+
 			if (scr_phys_move_towards_point(myOval,spd,xTarget,yTarget) == false)
 			{
 				timer1 = -1;	

@@ -13,6 +13,9 @@ function scr_player_create()
 	//lock in place
 	phy_fixed_rotation = true;
 	
+	//debug
+	showPhysDebug = -1;
+	
 	//Create weapon holder
 	instance_create_depth(0,0,0,obj_weapon_pointer);
 

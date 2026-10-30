@@ -1,6 +1,6 @@
 phy_fixed_rotation = true;
 depth = -y;
-image_speed = 0.1;
+image_speed = 0.5;
 hit = false;
 
 dmgStack = 0;
@@ -18,9 +18,12 @@ xTarget = 0;
 yTarget = 0;
 spd = 0;
 
+original_mask = mask_index;
+collide = true;
+
 
 //create movement collission
-with instance_create_depth(x,y,0,obj_enemy_movementoval)
+with instance_create_depth(phy_position_x,phy_position_y+40,0,obj_enemy_movementoval)
 {
 	other.myOval = id;
 	friction = other.friction;
@@ -28,7 +31,7 @@ with instance_create_depth(x,y,0,obj_enemy_movementoval)
 	enemyId = other.id;	
 	enemyWidth = other.sprite_width;
 	enemyHeight = other.sprite_height;
-	physics_set_density(id, physics_get_density(other.id));
-	phy_active = false;
-	phy_active = true;
+	//physics_set_density(id, physics_get_density(other.id));
+	//phy_active = false;
+	//phy_active = true;
 }

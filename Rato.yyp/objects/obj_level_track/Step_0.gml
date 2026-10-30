@@ -14,8 +14,8 @@ var pPrevY = obj_player.phy_position_yprevious;
 //Room tiles are the exact incremental tile size so 32x32
 //Horizontal fits well into the game's resolution, 640px, but vertical,360, needs to be increased a bit to 
 //384px to fit nicely on the grid
-var roomTileX = floor(pX/640);
-var roomTileY = floor(pY/384);
+roomTileX = floor(pX/640);
+roomTileY = floor(pY/384);
 //Calculate the tile that the player was on last frame
 var roomPrevTileX = floor(pPrevX/640);
 var roomPrevTileY = floor(pY/384);

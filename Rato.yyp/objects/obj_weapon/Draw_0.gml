@@ -75,6 +75,7 @@ else
 	
 	var targX =obj_weapon_holder.phy_position_x + lengthdir_x(mouseDist,mouseAngle);
 	var targY =obj_weapon_holder.phy_position_y + lengthdir_y(mouseDist,mouseAngle);
+	rot = point_direction(obj_weapon_holder.phy_position_x,obj_weapon_holder.phy_position_y,targX,targY);
 	
 	if count == instance_number(obj_weapon)
 	{
@@ -83,10 +84,10 @@ else
 	
 	if point_distance(phy_position_x,phy_position_y,targX,targY) >10
 	{
+		//Strong Force
 		var px = lengthdir_x(15, rot);
 		var py = lengthdir_y(15, rot);
 		physics_apply_force(phy_com_x, phy_com_y, px, py);
-		show_debug_message("Strong force");
 	}
 	else
 	 {
@@ -98,10 +99,10 @@ else
 		}
 		else
 		{
+			//Weak force
 			var px = lengthdir_x(10, rot);
 			var py = lengthdir_y(10, rot);
 			physics_apply_force(phy_com_x, phy_com_y, px, py);
-			show_debug_message("Weak force");
 		}
 	}
 	

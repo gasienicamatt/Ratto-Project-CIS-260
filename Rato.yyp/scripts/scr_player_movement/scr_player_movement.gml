@@ -42,8 +42,6 @@ function scr_player_movement()
 	if instance_exists(obj_player)
 	{
 		obj_player.phy_position_x = phy_position_x;
-		obj_player.phy_position_y = phy_position_y;
+		obj_player.phy_position_y = phy_position_y-5;
 	}
-	
-	//show_debug_message("speed: " + string(spd));
 }

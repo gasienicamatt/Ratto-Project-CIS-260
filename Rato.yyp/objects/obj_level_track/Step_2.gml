@@ -18,7 +18,6 @@ if (buildCol == true)
 				var rmX = tilemap_get_x(tilemapId) + (r * tilemap_get_tile_width(tilemapId));
 	            var rmY = tilemap_get_y(tilemapId) + (c * tilemap_get_tile_height(tilemapId));
 				instance_create_depth(rmX,rmY,-9999,obj_wall);
-				show_debug_message("Collission x:"+string(rmX)+" y:"+string(rmY))
 			}
 		}
 	}
