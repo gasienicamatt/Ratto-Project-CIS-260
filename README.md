@@ -44,3 +44,13 @@ Ratto CIS 260 Project - V0.01
 
 10.10.2026
 * Changed some sprites to make sure they display better
+
+10.31.2026
+* Added a base for the forest level with its own tilesheet
+* Added a mole enemy with its behaviors
+* Redid the collision boxes for each enemy and the collission detection for the player and enemies
+* Forest level is populated with walls based on the tiles used 
+* Enemy walk path now won't taget the wall
+* Corrected physics for the sword(again)
+* A lot of performance fixes
+
