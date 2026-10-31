@@ -3,6 +3,7 @@
 
 //physics_draw_debug();
 
+scr_draw_reset();
 if enemyId.object_index != obj_enemy_mole
 {
 	draw_sprite(sprite_index,-1,x,y);
@@ -11,4 +12,9 @@ else
 {
 	//draw_set_font(fnt_kiwi);
 	//draw_text(x,y-40,string(id));
+}
+
+if enemyId.object_index == obj_enemy_mole && enemyId.collide == false
+{
+	draw_sprite(sprite_index,-1,x,y);
 }

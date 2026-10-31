@@ -77,11 +77,13 @@ else
 	var targY =obj_weapon_holder.phy_position_y + lengthdir_y(mouseDist,mouseAngle);
 	rot = point_direction(obj_weapon_holder.phy_position_x,obj_weapon_holder.phy_position_y,targX,targY);
 	
+	//Draw the tip of the weapon
+	/*
 	if count == instance_number(obj_weapon)
 	{
 		draw_circle_colour(targX,targY,3,c_red,c_red,false);
 	}
-	
+	*/
 	if point_distance(phy_position_x,phy_position_y,targX,targY) >10
 	{
 		//Strong Force

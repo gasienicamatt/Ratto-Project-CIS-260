@@ -56,5 +56,8 @@ function scr_enemy_state_mole_check()
 	if moleTimer <=0
 	{
 		//attack state	
+		moleTimer = moleAttDel;	
+		//collide = false;
+		state = scr_enemy_state_mole_preattack;
 	}
 }
