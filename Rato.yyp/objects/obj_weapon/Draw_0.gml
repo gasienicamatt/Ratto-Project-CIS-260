@@ -8,7 +8,7 @@ var dist = offset; // Distance from the object
 var rot = point_direction(x,y,mouse_x,mouse_y);
 
 //if the ball is not the first ball do not draw it
-if(parent !=1 && count!=1)
+if(parent !=1)
 {
 	if (count > (floor(global.setSwordLoops/2))&& phy_speed>10)
 	{
@@ -20,8 +20,24 @@ if(parent !=1 && count!=1)
 
 	if !(obj_player.sheath == true)
 	{
-		draw_set_colour(c_aqua);
-		draw_circle(x,y,3,false);
+		if count ==1
+		{
+			
+		}
+		else if count == 2
+		{
+			draw_sprite_ext(spr_sword_handle,0,x,y,1,1,image_angle+180,c_white,1)
+		}
+		else if count == instance_number(obj_weapon)
+		{
+			draw_sprite_ext(spr_swordcap,0,x,y,1,1,image_angle+180,c_white,1);
+		}
+		else
+		{
+			draw_sprite_ext(spr_sword,0,x,y,1,1,image_angle+180,c_white,1);
+		}
+		//draw_set_colour(c_aqua);
+		//draw_circle(x,y,3,false);
 	}
 
 	scr_draw_reset();
@@ -31,6 +47,7 @@ if(parent !=1 && count!=1)
 //draw mouse hand in place of the first sphere 
 if (count == 1) 
 {
+	depth -=2;
 	if obj_player.sheath == true
 	{
 		if count == 1

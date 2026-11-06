@@ -34,5 +34,5 @@
   "tileWidth":32,
   "tilexoff":2,
   "tileyoff":2,
-  "tile_count":120,
+  "tile_count":132,
 }

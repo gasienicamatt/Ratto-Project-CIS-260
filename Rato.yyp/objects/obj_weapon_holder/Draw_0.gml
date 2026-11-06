@@ -1,7 +1,7 @@
 depth = -999999;
 
 
-rot = point_direction(x,y,obj_weapon_pointer.x,obj_weapon_pointer.y)+2;
+rot = point_direction(x,y,obj_weapon_pointer.x,obj_weapon_pointer.y)+1;
 
 // Calculate the new X and Y coordinates around the object
 px = obj_weapon_holder.x + lengthdir_x(5, rot);

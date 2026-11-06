@@ -41,6 +41,7 @@
     {"$GMObjectProperty":"v2","%Name":"contactDmg","filters":[],"listItems":[],"multiselect":false,"name":"contactDmg","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"5","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"ovalOffX","filters":[],"listItems":[],"multiselect":false,"name":"ovalOffX","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"ovalOffY","filters":[],"listItems":[],"multiselect":false,"name":"ovalOffY","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"experience","filters":[],"listItems":[],"multiselect":false,"name":"experience","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":1,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

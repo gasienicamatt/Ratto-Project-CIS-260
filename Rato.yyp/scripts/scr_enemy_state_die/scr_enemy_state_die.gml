@@ -6,5 +6,10 @@ function scr_enemy_state_die()
 		sprite_index = other.death_sprite;
 		face = 	0;
 	}
+	
+	if instance_exists(obj_player)
+	{
+		obj_player.add_xp(experience);	
+	}
 	instance_destroy();
 }

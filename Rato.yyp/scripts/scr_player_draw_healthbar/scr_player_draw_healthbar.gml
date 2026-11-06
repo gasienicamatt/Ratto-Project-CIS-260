@@ -15,5 +15,5 @@ function scr_player_draw_healthbar()
 	draw_set_font(fnt_kiwi);
 	
 	//Actually draw the healthbar
-	draw_healthbar(barX,barY,barX + barWidth,barY + barHeight,barHp,c_black,c_red,c_white,0,true,false)
+	draw_healthbar(barX,barY,barX + barWidth,barY + barHeight,barHp,c_black,c_red,c_white,0,true,true)
 }
