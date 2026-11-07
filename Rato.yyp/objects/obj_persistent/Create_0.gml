@@ -1,8 +1,9 @@
 //Weapon variables
 global.swordLength = 0;
-global.setSwordLoops = 5;
+global.setSwordLoops = 2;
 global.swordJointOffset = 8;
 global.hp = 20;
+global.cheese = 0;
 
 //EXP gain
 global.lvl = 1;

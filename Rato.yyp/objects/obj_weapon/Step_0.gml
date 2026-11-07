@@ -27,3 +27,11 @@ if point_distance(phy_position_x,phy_position_y,obj_weapon_holder.x,obj_weapon_h
 	phy_position_x = obj_weapon_holder.phy_position_x;
 	phy_position_y = obj_weapon_holder.phy_position_y;
 }
+if !(obj_player.sheath == true)
+{
+	if count == 0
+	{
+		phy_position_x = obj_weapon_holder.phy_position_x;
+		phy_position_y = obj_weapon_holder.phy_position_y;	
+	}
+}

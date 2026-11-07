@@ -56,7 +56,23 @@ function scr_player_create()
         
 	        // Restore hea;th
 	        hp = maxHp;
-
+			
+			with instance_create_depth(phy_position_x,phy_position_y-35,-999,obj_player_exp_lvlup)
+			{
+				killTimer = 120;
+			}	
+			
+			with(obj_enemy_movementoval)
+			{
+				var source_x = obj_player.x; 
+				var source_y = obj_player.y;
+				var force_strength = 555;
+				var push_dir = point_direction(source_x, source_y, x, y);
+    
+			    var impulse_x = lengthdir_x(force_strength, push_dir);
+			    var impulse_y = lengthdir_y(force_strength, push_dir);
+				physics_apply_impulse(obj_player.x, obj_player.y, impulse_x, impulse_y)	
+			}
 	        show_debug_message("Leveled Up! Current Level: " + string(global.lvl));
 			
 	    }

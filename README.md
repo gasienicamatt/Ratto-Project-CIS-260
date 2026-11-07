@@ -54,3 +54,13 @@ Ratto CIS 260 Project - V0.01
 * Corrected physics for the sword(again)
 * A lot of performance fixes
 
+11.07.2026
+* Added exp gain
+* Added currency gain (cheese)
+* The sword now has actual visual representation of the sword made of 3 segments that replace the physics objects used for damaging enemies
+* You can now level up. The player gains skill points when leveling up (cannot be allocated as of rn)
+* Added pickups, cheese, with corresponding animations
+* Added a rough version of a map used for the shopkeeper, here the player will be able to purchase items and upgrade their sword
+* Finalized forest sprites
+* Added shop to the map
+
