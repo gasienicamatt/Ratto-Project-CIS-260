@@ -9,7 +9,6 @@ if image_index >  image_number - 6
 	else
 	{
 		image_speed = 0.2;	
-		
 	}
 }
 
@@ -17,3 +16,8 @@ if sprite_index == spr_enemy_mole_death
 {
 	image_speed = 0.8;
 }	
+
+if scr_enemy_activeroom_bool() == false
+{
+	instance_destroy();	
+}

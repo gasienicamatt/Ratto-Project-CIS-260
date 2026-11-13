@@ -10,7 +10,7 @@ function scr_player_draw_cheese()
 	draw_set_font(fnt_kiwi);
 	
 	//Draw cheese counter
-	text = "[fnt_kiwi_shadow][fa_left][c_yellow]"+string(global.cheese)+"C";
+	text = "[fnt_kiwi_shadow][fa_left][c_yellow]"+string(global.cheese)+" [spr_ico_cheese]";
 
 	myText = scribble(text);
 

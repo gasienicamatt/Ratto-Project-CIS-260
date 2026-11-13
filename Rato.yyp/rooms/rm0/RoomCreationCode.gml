@@ -1,2 +1,2 @@
 window_center();
-room_goto(rm_combattest);
+room_goto(rm_worldmap);

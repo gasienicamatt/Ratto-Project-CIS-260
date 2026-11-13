@@ -4,16 +4,16 @@ function scr_enemy_activeroom_bool()
 {
 	if (instance_exists(obj_player))
 	{
-		pX = phy_position_x;
-		pY = phy_position_y;
+		pX = x;
+		pY = y;
 	
 		//check which room the enemy is inside
 		roomTileX = floor(pX/640);
 		roomTileY = floor(pY/384);
 		
 		//Camera inside tile
-		playerTileX = floor(obj_player.phy_position_x/640);
-		playerTileY = floor(obj_player.phy_position_y/384);
+		playerTileX = floor(obj_player.x/640);
+		playerTileY = floor(obj_player.y/384);
 	
 		if (roomTileX == playerTileX && roomTileY == playerTileY)
 		{

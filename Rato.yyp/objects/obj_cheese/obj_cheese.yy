@@ -26,8 +26,8 @@
   "physicsSensor":true,
   "physicsShape":0,
   "physicsShapePoints":[
-    {"x":16.0,"y":24.0,},
-    {"x":8.0,"y":24.0,},
+    {"x":18.0,"y":44.0,},
+    {"x":2.0,"y":44.0,},
   ],
   "physicsStartAwake":true,
   "properties":[],
