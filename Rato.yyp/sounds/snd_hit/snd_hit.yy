@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.025986,
+  "duration":0.025986394,
   "exportDir":"",
   "name":"snd_hit",
   "parent":{

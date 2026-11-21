@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.177302,
+  "duration":0.17730159,
   "exportDir":"",
   "name":"snd_plink",
   "parent":{

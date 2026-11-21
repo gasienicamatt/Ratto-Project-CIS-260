@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.777574,
+  "duration":0.7775737,
   "exportDir":"",
   "name":"snd_key",
   "parent":{

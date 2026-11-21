@@ -30,11 +30,11 @@ if(parent !=1)
 		}
 		else if count == instance_number(obj_weapon)
 		{
-			draw_sprite_ext(spr_swordcap,0,x,y,1,1,image_angle+180,c_white,1);
+			draw_sprite_ext(spr_swordcap,0,x,y,width,1,image_angle+180,c_white,1);
 		}
 		else
 		{
-			draw_sprite_ext(spr_sword,0,x,y,1,1,image_angle+180,c_white,1);
+			draw_sprite_ext(spr_sword,0,x,y,width,1,image_angle+180,c_white,1);
 		}
 		//draw_set_colour(c_aqua);
 		//draw_circle(x,y,3,false);
@@ -43,6 +43,11 @@ if(parent !=1)
 	scr_draw_reset();
 	
 }
+/*
+if mouse_check_button(mb_right)
+{
+	width ++;	
+}*/
 
 //draw mouse hand in place of the first sphere 
 if (count == 1) 
@@ -125,13 +130,4 @@ else
 		}
 	}
 	
-}
-
-//draw debug order
-if keyboard_check(ord("E"))
-{
-	draw_set_alpha(1);
-	draw_set_font(fnt_kiwi);
-	draw_set_colour(c_white);
-	draw_text(x+lengthdir_x(20+(count*10), rot),y+lengthdir_y(20+(count*10), rot),string(count));
 }

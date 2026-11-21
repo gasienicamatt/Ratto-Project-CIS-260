@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.64678,
+  "duration":0.6467801,
   "exportDir":"",
   "name":"snd_playerdeath",
   "parent":{

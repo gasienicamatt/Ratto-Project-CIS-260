@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.64093,
+  "duration":0.6409297,
   "exportDir":"",
   "name":"snd_upgrade",
   "parent":{
