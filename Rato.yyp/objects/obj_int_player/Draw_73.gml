@@ -4,6 +4,10 @@ if drawUp == true
 {
 	draw_text(x,y-100,"[E]")	
 }
+if drawUse == true
+{
+	draw_text(x,y-100,"[E]- Buy")	
+}
 
 draw_set_color(c_red);
 draw_set_alpha(1);

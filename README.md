@@ -64,3 +64,21 @@ Ratto CIS 260 Project - V0.01
 * Finalized forest sprites
 * Added shop to the map
 
+11.12.2026
+* UI rework
+* EXP bar rework and HP rework to lower the size taken on the screen while increasing the contrast so the player can still easily see their stats
+
+11.26.2026
+* Changed the shop from a 2D RPG style to side view with multiple flat rooms
+* Added a bigger version of the main character with their own (non-functional) sword
+* Added a way to go from room to room
+
+12.05.2026
+* You can upgrade your sword in the shop for 10 cheese each
+* Changed the amount of cheese given so the progression in final prototype can be experienced a bit faster 
+* Added a path leading back to the main map in the forest level
+* Fixed enemeis sometimes facing the wrong way
+* The sword present in the shop room now reacts to player mouse movement
+* Changed the graphics for the shop keeper and the blacksmiths
+* Exported a playable .exe version and uploaded it to the github repo as well as the powerpoint, and updated documentation redone with a markdown template 
+

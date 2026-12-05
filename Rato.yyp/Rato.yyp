@@ -230,6 +230,7 @@
     {"id":{"name":"scr_player_draw_healthbar","path":"scripts/scr_player_draw_healthbar/scr_player_draw_healthbar.yy",},},
     {"id":{"name":"scr_player_draw","path":"scripts/scr_player_draw/scr_player_draw.yy",},},
     {"id":{"name":"scr_player_movement","path":"scripts/scr_player_movement/scr_player_movement.yy",},},
+    {"id":{"name":"scr_sword_add_segment_store","path":"scripts/scr_sword_add_segment_store/scr_sword_add_segment_store.yy",},},
     {"id":{"name":"scr_sword_add_segment","path":"scripts/scr_sword_add_segment/scr_sword_add_segment.yy",},},
     {"id":{"name":"scr_sword_remove_segment","path":"scripts/scr_sword_remove_segment/scr_sword_remove_segment.yy",},},
     {"id":{"name":"scr_sword_rubbery_store","path":"scripts/scr_sword_rubbery_store/scr_sword_rubbery_store.yy",},},

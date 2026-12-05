@@ -9,8 +9,8 @@
   "name":"obj_trig_add_length",
   "overriddenProperties":[],
   "parent":{
-    "name":"Triggers",
-    "path":"folders/Objects/Triggers.yy",
+    "name":"Logic",
+    "path":"folders/Objects/Interactive Screens/Logic.yy",
   },
   "parentObjectId":null,
   "persistent":false,

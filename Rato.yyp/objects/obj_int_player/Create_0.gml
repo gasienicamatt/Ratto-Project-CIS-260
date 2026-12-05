@@ -1,8 +1,9 @@
 /// @description Insert description here
 // You can write your code in this editor
-spd = 2.5;
+spd = 3;
 image_speed = 0.1;
 sheath = false;
+drawUse = false;
 
 instance_create_depth(0,0,0,obj_weapon_pointer);
 

@@ -28,8 +28,28 @@ if instance_exists(obj_int_door_up)
 			        break;
 			    }
 			}
-			phy_position_x = targetInst.x
-			phy_position_y = targetInst.y
+			
+			with (obj_weapon)
+			{
+				instance_destroy();	
+			}
+			with (obj_weapon_store)
+			{
+				instance_destroy();		
+			}
+			with (obj_weapon_holder_store)
+			{
+				instance_destroy();		
+			}
+			with (obj_weapon_dir_store)
+			{
+				instance_destroy();		
+			}
+			
+			phy_position_x = targetInst.x;
+			phy_position_y = targetInst.y;
+			
+			scr_sword_rubbery_store();
 		}
 	}
 	else
@@ -40,6 +60,37 @@ if instance_exists(obj_int_door_up)
 else
 {
 	drawUp = false;
+}
+
+if instance_exists(obj_trig_add_length)
+{
+	price = 10;
+	price_increase = 1.5;
+	lengthLevel = global.setSwordLoops-2;
+
+	calcPrice = price *  lengthLevel;
+	calcPrice = 10;
+	var nearestdoor = instance_nearest(phy_position_x,phy_position_y,obj_trig_add_length)
+	if point_distance(nearestdoor.x,nearestdoor.y,x,y) < 64
+	{
+		drawUse = true
+		if key_interact_pressed
+		{
+			if global.cheese >= calcPrice
+			{
+				global.cheese -= calcPrice; 
+				scr_sword_add_segment_store();
+			}
+			else
+			{
+					
+			}
+		}
+	}
+	else
+	{
+		drawUse = false;	
+	}
 }
 
 if mouse_check_button_pressed(mb_left)

@@ -85,7 +85,7 @@ else
 	rot = point_direction(obj_weapon_holder_store.phy_position_x,obj_weapon_holder_store.phy_position_y,targX,targY);
 
 	//Strong Force
-	var px = lengthdir_x(100, rot);
-	var py = lengthdir_y(100, rot);
+	var px = lengthdir_x(10, rot);
+	var py = lengthdir_y(10, rot);
 	physics_apply_force(phy_com_x, phy_com_y, px, py);
 }

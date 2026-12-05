@@ -22,7 +22,7 @@ if (collision_circle(x,y,4,obj_enemy_parent,false,true) && hurt_timer <=0 && phy
 }
 
 //Fallback in case of physics bug
-if point_distance(phy_position_x,phy_position_y,obj_weapon_holder.x,obj_weapon_holder.y) > count * global.swordJointOffset + 20
+if point_distance(phy_position_x,phy_position_y,obj_weapon_holder.x,obj_weapon_holder.y) > count * global.swordJointOffset + 100
 {
 	phy_position_x = obj_weapon_holder.phy_position_x;
 	phy_position_y = obj_weapon_holder.phy_position_y;
