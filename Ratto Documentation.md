@@ -1,8 +1,8 @@
 # Software Requirements Specification
-## For <Ratto>
+## For Ratto
 
 Version 0.1  
-Prepared by <Judy>  
+Prepared by Judy
 <CIS 260>  
 <12.5.2026>  
 
@@ -64,16 +64,16 @@ This document covers Ratto, a 2D action RPG developed in GameMaker 2.3 for Micro
 * 2DBox - the internal framework that runs GM physics calculations 
 
 ### 1.4 Document Overview
-The rest of this document details the poduct overview as well as software and hardware requirements that this software must adhere to and the publishing on storefronts.
+The rest of this document details the product overview as well as software and hardware requirements that this software must adhere to and the publishing on storefronts.
 
 ## 2. Product Overview
 > Ratto is a standalone, single-player 2D action RPG with incremental features built using the GM engine for Microsoft Windows.
 
 ### 2.1 Product Perspective
-This is a spiritual successor to Ginormo Sword, a flash game released in 2008 by Baraboga games and available online. It features many similarities, such as a gigantic sword, map structure and level-based game design, but differenciates itself by its art style, and physics-based gameplay
+This is a spiritual successor to Ginormo Sword, a flash game released in 2008 by Baraboga games and available online. It features many similarities, such as a gigantic sword, map structure and level-based game design, but differentiates itself by its art style, and physics-based gameplay
 
 ### 2.2 Product Functions
-* Must allow the player to swing their sword without any visual hickups
+* Must allow the player to swing their sword without any visual hiccups
 * Will feature at least 5 levels and a final boss area
 * Will have at least one store populated with rabbits saved during the course of the game
 * Must feature animations for each character including the player
@@ -95,14 +95,14 @@ Updates to GM can slow down the progress, for this reason the engine will not be
 
 ### 2.6 Apportioning of Requirements
 To meet the December 2026 CIS 260 capstone deadline, features are divided between the current prototype and planned final release in 2027:
-* Current prototype: Includes the overworld map, one playable combat level, a shop with sword upgrade, sword physic, basic enemy AI
-* After college expansion: Adds the remaining levels and bosses, rare enemy variants, skills and spells, weapon sheathing/shield mechanics, automated attack options, and music and soud effects.
+* Current prototype: Includes the over world map, one playable combat level, a shop with sword upgrade, sword physic, basic enemy AI
+* After college expansion: Adds the remaining levels and bosses, rare enemy variants, skills and spells, weapon sheathing/shield mechanics, automated attack options, and music and sound effects.
 * Commercial launch v1.0: Completes full testing, bug fixing, Steam SDK and itch.io integration, for a $1 release on both sites.
 
 ## 3. Requirements
 > This software was designed to run on Windows computers. It is provided as a zipped file and requires unpacking before use.
 
-> The recommended requiremens:
+> The recommended requirements:
 * OS: At least Windows 10 (64-bit)
 * Processor: Dual-core CPU (2.0 GHz or faster)
 * Memory: 2 GB RAM
@@ -117,13 +117,13 @@ To meet the December 2026 CIS 260 capstone deadline, features are divided betwee
 * Headphones or speaker for audio output
 
 #### 3.1.1 User interfaces
-The game will feature main menus, with settings and buttons for navigation. Sliders for assigning the volume amount and tick boxes for turning that on and off. The sjop will be used by walking around and pressing the "E" button to purchase items. If the specified amount of cheese is not in the player's possession they will be told they don't have enough.
+The game will feature main menus, with settings and buttons for navigation. Sliders for assigning the volume amount and tick boxes for turning that on and off. The shop will be used by walking around and pressing the "E" button to purchase items. If the specified amount of cheese is not in the player's possession they will be told they don't have enough.
 
 #### 3.1.2 Hardware interfaces
-Mouse key presses and held buttons will be detected for interactions. Key presses and holds will similarily be used for menus, gameplay and for using window buttons. 
+Mouse key presses and held buttons will be detected for interactions. Key presses and holds will similarly be used for menus, gameplay and for using window buttons. 
 
 #### 3.1.3 Software interfaces
-This game will be able to interface with the Steam client via the Steam SKD. To do this the user will need a stable internet connection, a Steam account, and a purchased copy of the game. Similarily, the itch.io launcher will be integrated into its own version of the game, for this the user will also need the launcher and the account with internet access.
+This game will be able to interface with the Steam client via the Steam SKD. To do this the user will need a stable internet connection, a Steam account, and a purchased copy of the game. Similarly, the itch.io launcher will be integrated into its own version of the game, for this the user will also need the launcher and the account with internet access.
 
 ### 3.2 Performance
 Any laptop with a refresh rate lower than 60 can cause the internal simulation to break causing physics bugs and visual glitches.
@@ -138,7 +138,7 @@ This game will not need any advance knowledge to be installed, the bulk of the i
 The current version needs to be unzipped to be playable. A future version could feature installation depending on how the size will be affected and how Steam SKD functions to install the files.
 
 #### 3.5.2 Distribution
-The game will be distributed via Steam and itch.io which are allowed in most countries. For the ones that don't allow these platforms a separate purchase option could be made available later via a dedicated Ratto game with a paypal option. 
+The game will be distributed via Steam and itch.io which are allowed in most countries. For the ones that don't allow these platforms a separate purchase option could be made available later via a dedicated Ratto game with a PayPal option. 
 
 #### 3.5.3 Maintainability
 A current version of Gm as well as the GM account will be necessary to update this game in the future.
@@ -147,7 +147,7 @@ A current version of Gm as well as the GM account will be necessary to update th
 Some aspects of this game can be reused later. The text generation is running via Scribble which is a 3rd party framework and can be reused freely through their open source license, any changes made can be later used in future products.
 
 #### 3.5.5 Portability
-Due to it being made in Gamemaker 2.3 the software will be easity portable to Mac and Linux, and consoles. Although for MAc and consoles it would have to be submitted through a lengthy and costly certification process. 
+Due to it being made in Gamemaker 2.3 the software will be easily portable to Mac and Linux, and consoles. Although for Mac and consoles it would have to be submitted through a lengthy and costly certification process. 
 
 #### 3.5.6 Cost
 This game will cost $1 on each platform. With the cut on Steam this gives about 70 cents per copy sold
@@ -160,10 +160,10 @@ The game is attached to the repository as a playable .exe version. The current p
 
 ## 4. Verification
 >The software will be tested via a mix of informal qa and larger more spread out testing, planned to be administered monthly.
-* Informal testing - There are 3 people I know who cna test this with me and provide me with feedback and criticism although they are biased due to our long relationshiip.
+* Informal testing - There are 3 people I know who can test this with me and provide me with feedback and criticism although they are biased due to our long relationship.
 * Monthly testing - A random assortment of users would be gathered and allowed to play a version of the game. Then they would have to fill out a survey with their experience rating which features they liked the most, which they liked the least and what changes they would like to see.
-* Beta - Steam allows their developers to produce beta keys which can be used to give access to testers without a fear of the files being redistibuted. The access can be revoked as well if any fould play is discovered. The participants would get a full version of the game when it is out as a thank you for testing as well as their name/nickname in the credits.
+* Beta - Steam allows their developers to produce beta keys which can be used to give access to testers without a fear of the files being redistributed. The access can be revoked as well if any foul play is discovered. The participants would get a full version of the game when it is out as a thank you for testing as well as their name/nickname in the credits.
 
-<!-- Based on a template from : https://github.com/QORKRU/Template-SRS/blob/master/template.md#12-product-scope-->
+Based on a template from : https://github.com/QORKRU/Template-SRS/blob/master/template.md#12-product-scope
 <!-- ieee 15288:2015 -->
 
